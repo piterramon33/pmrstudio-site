@@ -1074,3 +1074,21 @@ h2{ font-size:clamp(26px,3vw,34px); }
 /* PDF modal */
 .pdf-modal__frame{ width:100%; height:100%; border:0; border-radius:14px; background:var(--bg2); }
 .pdf-modal__actions{ display:flex; justify-content:flex-end; margin-top:10px; }
+
+/* Packages + hourly rates (2026-11-29) */
+.packs-grid{ display:grid; grid-template-columns:repeat(5,1fr); gap:14px; align-items:stretch; }
+.pack{ display:flex; flex-direction:column; gap:10px; }
+.pack h3{ margin:0; font-size:18px; line-height:1.25; min-height:2.5em; }
+.pack p.small{ margin:0; }
+.pack .price{ font-size:34px; white-space:nowrap; }
+.price small{ font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial; font-size:13px; font-weight:800; color:var(--muted); letter-spacing:.04em; margin-right:2px; }
+.pack-meta{ margin-top:auto; align-self:flex-start; padding:6px 10px; border-radius:10px; background:var(--accentSoft); color:var(--accent2); font-weight:700; font-size:12.5px; line-height:1.35; }
+.hourly-title{ margin:30px 0 12px; font-size:22px; }
+.hourly-grid{ display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+.hourly{ display:flex; align-items:center; justify-content:space-between; gap:16px; }
+.hourly strong{ font-family:var(--serif); font-size:18px; }
+.hourly p.small{ margin:4px 0 0; }
+.hourly .price{ font-size:30px; white-space:nowrap; }
+@media (max-width:1100px){ .packs-grid{ grid-template-columns:repeat(3,1fr); } .pack h3{ min-height:0; } }
+@media (max-width:760px){ .packs-grid{ grid-template-columns:repeat(2,1fr); } .hourly-grid{ grid-template-columns:1fr; } }
+@media (max-width:520px){ .packs-grid{ grid-template-columns:1fr; } }

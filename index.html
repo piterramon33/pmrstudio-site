@@ -51,7 +51,7 @@
   }
   </script>
 
-  <link rel="stylesheet" href="assets/style.css?v=20261127" />
+  <link rel="stylesheet" href="assets/style.css?v=20261129" />
 </head>
 
 <body>
@@ -382,49 +382,68 @@
 
     <!-- PRICING -->
     <section id="tiers" class="container section">
-      <h2 data-i18n="tiers_title">Pricing</h2>
-      <p class="sub" data-i18n="tiers_sub">Simple hourly rates. For bots, ERPs and larger builds I quote per project with milestones.</p>
+      <h2 data-i18n="tiers_title">Packages & pricing</h2>
+      <p class="sub" data-i18n="tiers_sub">Packages with a clear scope and price. If your case doesn't fit one, we work by the hour.</p>
 
-      <div class="tiers-grid">
-        <article class="card lift reveal tier">
-          <h3 data-i18n="tier1_title">One-time work</h3>
-          <div class="price">$25<span data-i18n="per_hour">/hour</span></div>
-          <p class="small" data-i18n="tier1_desc">A specific task with a clear start and end.</p>
-          <ul class="checklist">
-            <li data-i18n="tier1_b1">A first bot or automation flow</li>
-            <li data-i18n="tier1_b2">Spreadsheet rescue or dashboard fix</li>
-            <li data-i18n="tier1_b3">An integration between two tools</li>
-          </ul>
-          <a class="btn primary" href="#contact" data-i18n="tier_cta">Contact me</a>
+      <div class="packs-grid">
+        <article class="card lift reveal pack">
+          <h3>PMR Quick Fix</h3>
+          <div class="price"><small>USD</small> 75</div>
+          <p class="small" data-i18n="pk1_d">Repair of a spreadsheet, an integration or a one-off technical task.</p>
+          <span class="pack-meta" data-i18n="pk1_m">Up to 3 hours of work</span>
         </article>
 
-        <article class="card lift reveal tier tier-highlight">
-          <span class="tier-flag" data-i18n="tier2_flag">Best value</span>
-          <h3 data-i18n="tier2_title">Recurring support</h3>
-          <div class="price">$20<span data-i18n="per_hour">/hour</span></div>
-          <p class="small" data-i18n="tier2_desc">Ongoing hours every month to keep bots and systems improving.</p>
-          <ul class="checklist">
-            <li data-i18n="tier2_b1">Bot tuning, new intents and flows</li>
-            <li data-i18n="tier2_b2">Maintenance of automations and systems</li>
-            <li data-i18n="tier2_b3">Priority response and continuous iteration</li>
-          </ul>
-          <a class="btn primary" href="#contact" data-i18n="tier_cta">Contact me</a>
+        <article class="card lift reveal pack">
+          <h3>PMR Automation Express</h3>
+          <div class="price"><small>USD</small> 149</div>
+          <p class="small" data-i18n="pk2_d">Automation of a simple process, with testing and documentation.</p>
+          <span class="pack-meta" data-i18n="pk2_m">Up to 6 hours of work</span>
         </article>
 
-        <article class="card lift reveal tier">
-          <h3 data-i18n="tier3_title">Turnkey project</h3>
-          <div class="price" data-i18n="tier3_price">Custom</div>
-          <p class="small" data-i18n="tier3_desc">Fixed scope and price for complete builds.</p>
-          <ul class="checklist">
-            <li data-i18n="tier3_b1">AI bots connected to your CRM</li>
-            <li data-i18n="tier3_b2">Custom ERPs and web platforms</li>
-            <li data-i18n="tier3_b3">Documentation and team training</li>
-          </ul>
-          <a class="btn primary" href="#contact" data-i18n="tier_cta">Contact me</a>
+        <article class="card lift reveal pack tier-highlight">
+          <h3>PMR AI Bot Starter</h3>
+          <div class="price"><small>USD</small> 249+</div>
+          <p class="small" data-i18n="pk3_d">Pilot assistant for frequent questions, catalog and handoff to sales.</p>
+          <span class="pack-meta" data-i18n="pk3_m">Limited scope · Infrastructure billed separately</span>
+        </article>
+
+        <article class="card lift reveal pack">
+          <h3>PMR Business Systems</h3>
+          <div class="price"><small>USD</small> 499+</div>
+          <p class="small" data-i18n="pk4_d">Custom systems, inventories, intranets and business platforms.</p>
+        </article>
+
+        <article class="card lift reveal pack">
+          <h3>PMR Care</h3>
+          <div class="price"><small>USD</small> 80<span data-i18n="per_month">/month</span></div>
+          <p class="small" data-i18n="pk5_d">Ongoing maintenance and improvements.</p>
+          <span class="pack-meta" data-i18n="pk5_m">4 hours per month included</span>
         </article>
       </div>
 
+      <h3 class="hourly-title" data-i18n="hourly_title">Hourly rates</h3>
+      <div class="hourly-grid">
+        <div class="card reveal hourly">
+          <div>
+            <strong data-i18n="tier2_title">Recurring support</strong>
+            <p class="small" data-i18n="tier2_desc">Ongoing hours every month to keep bots and systems improving.</p>
+          </div>
+          <div class="price"><small>USD</small> 20<span data-i18n="per_hour">/hour</span></div>
+        </div>
+        <div class="card reveal hourly">
+          <div>
+            <strong data-i18n="tier1_title">One-time work</strong>
+            <p class="small" data-i18n="tier1_desc">A specific task with a clear start and end.</p>
+          </div>
+          <div class="price"><small>USD</small> 25<span data-i18n="per_hour">/hour</span></div>
+        </div>
+      </div>
+
       <p class="small note" data-i18n="tiers_note">Rates in USD. Share scope, tools and timeline and I'll propose the simplest starting point.</p>
+
+      <div class="cta">
+        <a class="btn primary" href="#contact" data-i18n="tier_cta">Contact me</a>
+      </div>
     </section>
 
     <!-- PROCESS -->
@@ -476,7 +495,7 @@
 
         <details class="reveal">
           <summary data-i18n="faq_q5">How does pricing work?</summary>
-          <div class="faq-body" data-i18n="faq_a5">$25/hour for one-time work and $20/hour for recurring support. Bots, ERPs and larger builds are quoted per project with milestones.</div>
+          <div class="faq-body" data-i18n="faq_a5">Packages start at USD 75 (Quick Fix); AI bots from USD 249 and custom systems from USD 499. Maintenance is USD 80/month. By the hour: USD 25 for one-time work and USD 20 for recurring support.</div>
         </details>
 
         <details class="reveal">
@@ -583,9 +602,9 @@
   </footer>
 
   <!-- Scripts -->
-  <script src="assets/js/i18n.js?v=20261128" defer></script>
+  <script src="assets/js/i18n.js?v=20261129" defer></script>
   <script src="assets/js/main.js?v=20261127" defer></script>
-  <script src="assets/js/chatbot.js?v=20261128" defer></script>
+  <script src="assets/js/chatbot.js?v=20261129" defer></script>
   <script src="assets/js/pdf-preview.js?v=2026-01-10" defer></script>
 </body>
 </html>
