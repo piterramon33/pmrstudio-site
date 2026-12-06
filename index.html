@@ -31,7 +31,7 @@
   <meta name="twitter:description" content="AI bots, automation and custom systems that save hours of manual work." />
   <meta name="twitter:image" content="https://pmrstudio.site/assets/img/brand/og-cover.jpg" />
 
-  <meta name="theme-color" content="#2e7d32" />
+  <meta name="theme-color" content="#0c1d13" />
 
   <!-- Structured data -->
   <script type="application/ld+json">
@@ -51,11 +51,12 @@
   }
   </script>
 
-  <link rel="stylesheet" href="assets/style.css?v=20261129" />
+  <link rel="stylesheet" href="assets/style.css?v=20261206" />
 </head>
 
-<body>
+<body class="home">
   <a id="top"></a>
+  <div class="progress" data-progress aria-hidden="true"></div>
 
   <!-- HEADER -->
   <header class="container header" data-header>
@@ -92,58 +93,83 @@
   <main>
     <!-- HERO -->
     <section class="hero">
-      <div class="container hero-inner">
-        <div class="hero-copy">
-          <span class="pill" data-i18n="hero_pill">Full Stack & AI Automation · Bots · Custom Systems · ES/EN/IT/PT</span>
+      <div class="hero-bg" aria-hidden="true">
+        <span class="glow g1"></span><span class="glow g2"></span><span class="glow g3"></span>
+      </div>
 
-          <h1 data-i18n="hero_h1">AI bots and custom systems that save your team hours every week.</h1>
+      <div class="container">
+        <div class="hero-inner">
+          <div class="hero-copy">
+            <span class="pill" data-i18n="hero_pill">Full Stack & AI Automation · Bots · Custom Systems · ES/EN/IT/PT</span>
 
-          <p class="lead" data-i18n="hero_lead">
-            I build AI agents for WhatsApp and Telegram that answer, take orders and book appointments 24/7, and the automation and systems behind them, connected to your CRM or Google Sheets.
-          </p>
+            <h1 data-i18n-html="hero_h1"><em class="hl">AI bots</em> and custom systems that give your team back <em class="hl hl-2">hours every week</em>.</h1>
 
-          <p class="hero-micro" data-i18n="hero_micro">
-            Scalable solutions that cut operational hours: from a rescued spreadsheet to a full ERP, delivered turnkey.
-          </p>
+            <p class="lead" data-i18n="hero_lead">
+              I build AI agents for WhatsApp and Telegram that answer, take orders and book appointments 24/7, and the automation and systems behind them, connected to your CRM or Google Sheets.
+            </p>
 
-          <p class="small hero-stack" data-i18n="hero_stack">
-            Stack: OpenAI API · Gemini · Claude · Python · n8n · Make · Webhooks · PHP · MySQL · JavaScript
-          </p>
+            <p class="hero-micro" data-i18n="hero_micro">
+              Scalable solutions that cut operational hours: from a rescued spreadsheet to a full ERP, delivered turnkey.
+            </p>
 
-          <div class="cta">
-            <a class="btn primary" href="https://wa.me/5492617624783" target="_blank" rel="noopener" data-i18n="cta_whatsapp">Message on WhatsApp</a>
-            <a class="btn ghost" href="mailto:info@pedromramon.com" data-i18n="cta_email">Email</a>
-            <a class="btn" href="#portfolio" data-i18n="cta_cases">See real cases</a>
+            <div class="cta">
+              <a class="btn primary" href="https://wa.me/5492617624783" target="_blank" rel="noopener" data-i18n="cta_whatsapp">Message on WhatsApp</a>
+              <a class="btn" href="#portfolio" data-i18n="cta_cases">See real cases</a>
+              <a class="btn" href="mailto:info@pedromramon.com" data-i18n="cta_email">Email</a>
+            </div>
+          </div>
+
+          <div class="phone-wrap">
+            <span class="float-chip fc1" aria-hidden="true">24/7</span>
+            <span class="float-chip fc2" aria-hidden="true">−70%</span>
+            <span class="float-chip fc3" aria-hidden="true">ES · EN · IT · PT</span>
+
+            <div class="phone">
+              <div class="phone-screen">
+                <div class="phone-top">
+                  <span class="phone-avatar" aria-hidden="true">IA</span>
+                  <div>
+                    <strong data-i18n="demo_name">Your business</strong>
+                    <small data-i18n="demo_status">AI assistant · online</small>
+                  </div>
+                </div>
+                <div class="phone-chat" data-demo>
+                  <p class="msg in" data-step data-i18n="demo_m1">Hi! Do you still have the family combo for tonight?</p>
+                  <p class="msg out" data-step data-i18n="demo_m2">Hi! Yes, 8 left. Pick-up or delivery?</p>
+                  <p class="msg in" data-step data-i18n="demo_m3">Delivery, around 9 pm.</p>
+                  <p class="msg out" data-step data-i18n="demo_m4">Done ✅ Order #1042 confirmed for 9:00 pm.</p>
+                  <p class="msg-log" data-step data-i18n="demo_log">Order saved to Google Sheets · team notified</p>
+                </div>
+              </div>
+            </div>
+            <p class="demo-label" data-i18n="hero_demo_label">Illustrative demo</p>
           </div>
         </div>
 
-        <aside class="hero-card card lift">
-          <h3 data-i18n="hero_card_title">What a bot does for your business</h3>
-
-          <ul class="checklist">
-            <li data-i18n="hero_card_b1">Answers customers instantly, 24/7, in natural language.</li>
-            <li data-i18n="hero_card_b2">Takes orders and books appointments without a human in the loop.</li>
-            <li data-i18n="hero_card_b3">Writes every conversation to your CRM or Google Sheets in real time.</li>
-            <li data-i18n="hero_card_b4">Hands over to your team when a person is really needed.</li>
-          </ul>
-
-          <div class="hero-kpis">
-            <div class="hero-kpi">
-              <strong>24/7</strong>
-              <span data-i18n="hero_kpi1_l">Immediate answers, also outside business hours</span>
-            </div>
-            <div class="hero-kpi">
-              <strong>−70%</strong>
-              <span data-i18n="hero_kpi2_l">Operational load on the sales team</span>
-            </div>
-            <div class="hero-kpi">
-              <strong>ES / EN / IT / PT</strong>
-              <span data-i18n="hero_kpi3_l">Bots and delivery in four languages</span>
-            </div>
+        <div class="hero-strip">
+          <div>
+            <strong>24/7</strong>
+            <span data-i18n="hero_kpi1_l">Immediate answers, also outside business hours</span>
           </div>
-        </aside>
+          <div>
+            <strong><span data-count="70" data-prefix="−" data-suffix="%">−70%</span></strong>
+            <span data-i18n="hero_kpi2_l">Operational load on the sales team</span>
+          </div>
+          <div>
+            <strong>ES · EN · IT · PT</strong>
+            <span data-i18n="hero_kpi3_l">Bots and delivery in four languages</span>
+          </div>
+        </div>
       </div>
     </section>
+
+    <!-- STACK MARQUEE -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>OpenAI API</span><span>Gemini</span><span>Claude</span><span>Python</span><span>n8n</span><span>Make</span><span>Webhooks</span><span>WhatsApp API</span><span>Telegram</span><span>PHP</span><span>MySQL</span><span>JavaScript</span><span>Google Sheets</span><span>Excel · VBA</span><span>WordPress</span><span>WooCommerce</span>
+        <span>OpenAI API</span><span>Gemini</span><span>Claude</span><span>Python</span><span>n8n</span><span>Make</span><span>Webhooks</span><span>WhatsApp API</span><span>Telegram</span><span>PHP</span><span>MySQL</span><span>JavaScript</span><span>Google Sheets</span><span>Excel · VBA</span><span>WordPress</span><span>WooCommerce</span>
+      </div>
+    </div>
 
     <!-- RESULTS -->
     <section id="proof" class="container section">
@@ -152,19 +178,19 @@
 
       <div class="grid">
         <article class="card lift reveal stat">
-          <div class="stat-num">−70%</div>
+          <div class="stat-num"><span data-count="70" data-prefix="−" data-suffix="%">−70%</span></div>
           <h3 data-i18n="proof1_t">Less load on the sales team</h3>
           <p data-i18n="proof1_d">AI bots that answer in natural language and take orders automatically, around the clock.</p>
         </article>
 
         <article class="card lift reveal stat">
-          <div class="stat-num" data-i18n="proof2_n">+12 h/week</div>
+          <div class="stat-num"><span data-count="12" data-prefix="+">+12</span><small data-i18n="unit_hweek">h/week</small></div>
           <h3 data-i18n="proof2_t">Saved with rescued spreadsheets</h3>
           <p data-i18n="proof2_d">Turnkey admin panels in Excel and Google Sheets with real-time stock, automatic alerts and 0% entry errors.</p>
         </article>
 
         <article class="card lift reveal stat">
-          <div class="stat-num">−40%</div>
+          <div class="stat-num"><span data-count="40" data-prefix="−" data-suffix="%">−40%</span></div>
           <h3 data-i18n="proof3_t">Administrative time with a custom ERP</h3>
           <p data-i18n="proof3_d">Isolated sheets and paper records replaced by one system, with full stock control in real time.</p>
         </article>
@@ -179,6 +205,13 @@
         <p class="sub" data-i18n="ai_sub">
           Your customers write on WhatsApp or Telegram. An AI agent answers, sells and books, and everything lands in your systems.
         </p>
+
+        <ol class="flow">
+          <li class="reveal"><strong data-i18n="fl1_t">Your customer</strong><span data-i18n="fl1_d">Writes on WhatsApp or Telegram, at any time.</span></li>
+          <li class="reveal"><strong data-i18n="fl2_t">AI agent</strong><span data-i18n="fl2_d">Understands, answers and takes the order or booking.</span></li>
+          <li class="reveal"><strong data-i18n="fl3_t">Your systems</strong><span data-i18n="fl3_d">CRM or Google Sheets updated in real time.</span></li>
+          <li class="reveal"><strong data-i18n="fl4_t">Your team</strong><span data-i18n="fl4_d">Steps in only when a person is really needed.</span></li>
+        </ol>
 
         <div class="grid">
           <div class="card reveal">
@@ -195,18 +228,57 @@
           </div>
         </div>
 
-        <div class="badges" aria-hidden="true">
-          <span class="badge">WhatsApp</span>
-          <span class="badge">Telegram</span>
-          <span class="badge">OpenAI API</span>
-          <span class="badge">Gemini</span>
-          <span class="badge">Claude</span>
-          <span class="badge">Python</span>
-          <span class="badge">n8n</span>
-          <span class="badge">Make</span>
-          <span class="badge">Webhooks</span>
-          <span class="badge">CRM</span>
-          <span class="badge">Google Sheets</span>
+        <div class="band-split">
+          <div class="card reveal">
+            <h3 data-i18n="hero_card_title">What a bot does for your business</h3>
+            <ul class="checklist">
+              <li data-i18n="hero_card_b1">Answers customers instantly, 24/7, in natural language.</li>
+              <li data-i18n="hero_card_b2">Takes orders and books appointments without a human in the loop.</li>
+              <li data-i18n="hero_card_b3">Writes every conversation to your CRM or Google Sheets in real time.</li>
+              <li data-i18n="hero_card_b4">Hands over to your team when a person is really needed.</li>
+            </ul>
+          </div>
+          <div class="card reveal">
+            <strong class="eyebrow" data-i18n="ai_stack_t">Tools I connect</strong>
+            <div class="badges">
+              <span class="badge">WhatsApp</span>
+              <span class="badge">Telegram</span>
+              <span class="badge">OpenAI API</span>
+              <span class="badge">Gemini</span>
+              <span class="badge">Claude</span>
+              <span class="badge">Python</span>
+              <span class="badge">n8n</span>
+              <span class="badge">Make</span>
+              <span class="badge">Webhooks</span>
+              <span class="badge">CRM</span>
+              <span class="badge">Google Sheets</span>
+            </div>
+          </div>
+        </div>
+
+        <h3 class="band-h3" data-i18n="ideas_title">What a bot could do in your business</h3>
+        <p class="ideas-note" data-i18n="ideas_note">Illustrative examples to spark ideas, not delivered cases.</p>
+        <div class="ideas">
+          <article class="card reveal idea">
+            <span class="ex-tag" data-i18n="ex_tag">Example</span>
+            <h4 data-i18n="idea1_t">Restaurants & food</h4>
+            <p data-i18n="idea1_d">Takes orders, answers menu questions and confirms delivery times.</p>
+          </article>
+          <article class="card reveal idea">
+            <span class="ex-tag" data-i18n="ex_tag">Example</span>
+            <h4 data-i18n="idea2_t">Clinics & health centers</h4>
+            <p data-i18n="idea2_d">Books, reschedules and reminds appointments without phone calls.</p>
+          </article>
+          <article class="card reveal idea">
+            <span class="ex-tag" data-i18n="ex_tag">Example</span>
+            <h4 data-i18n="idea3_t">Shops & distributors</h4>
+            <p data-i18n="idea3_d">Answers price and stock questions straight from your catalog.</p>
+          </article>
+          <article class="card reveal idea">
+            <span class="ex-tag" data-i18n="ex_tag">Example</span>
+            <h4 data-i18n="idea4_t">Services & B2B</h4>
+            <p data-i18n="idea4_d">Qualifies leads, collects the brief and hands it to sales.</p>
+          </article>
         </div>
 
         <div class="cta">
@@ -221,8 +293,8 @@
       <h2 data-i18n="services_title">Services</h2>
       <p class="sub" data-i18n="services_sub">AI first, with the systems behind it so the automation actually holds.</p>
 
-      <div class="grid">
-        <article class="card lift reveal">
+      <div class="grid svc-grid">
+        <article class="card lift reveal svc">
           <h3 data-i18n="svc1_t">AI chatbots & agents</h3>
           <p class="small" data-i18n="svc1_d">Support, orders and booking on WhatsApp and Telegram, 24/7 and in natural language.</p>
           <ul class="checklist">
@@ -232,7 +304,7 @@
           </ul>
         </article>
 
-        <article class="card lift reveal">
+        <article class="card lift reveal svc">
           <h3 data-i18n="svc2_t">Automation & integrations</h3>
           <p class="small" data-i18n="svc2_d">Your tools connected through APIs so data moves without anyone retyping it.</p>
           <ul class="checklist">
@@ -242,7 +314,7 @@
           </ul>
         </article>
 
-        <article class="card lift reveal">
+        <article class="card lift reveal svc">
           <h3 data-i18n="svc3_t">Spreadsheet Rescue</h3>
           <p class="small" data-i18n="svc3_d">Disconnected sheets and broken formulas turned into turnkey admin panels in Excel, VBA and Google Sheets.</p>
           <ul class="checklist">
@@ -252,7 +324,7 @@
           </ul>
         </article>
 
-        <article class="card lift reveal">
+        <article class="card lift reveal svc">
           <h3 data-i18n="svc4_t">Custom ERPs & intranets</h3>
           <p class="small" data-i18n="svc4_d">Complete systems in PHP, MySQL and JavaScript that unify the operation, from goods receipt to management reports.</p>
           <ul class="checklist">
@@ -262,7 +334,7 @@
           </ul>
         </article>
 
-        <article class="card lift reveal">
+        <article class="card lift reveal svc">
           <h3 data-i18n="svc5_t">Bulk data & document processing</h3>
           <p class="small" data-i18n="svc5_d">Web platforms that read, validate and report on hundreds of records in seconds.</p>
           <ul class="checklist">
@@ -272,7 +344,7 @@
           </ul>
         </article>
 
-        <article class="card lift reveal">
+        <article class="card lift reveal svc">
           <h3 data-i18n="svc6_t">E-commerce & B2B websites</h3>
           <p class="small" data-i18n="svc6_d">WordPress and WooCommerce sites built for conversion, fast on mobile and managed by your own team.</p>
           <ul class="checklist">
@@ -288,12 +360,31 @@
       </p>
     </section>
 
+    <!-- SECTORS -->
+    <section id="sectors" class="tone-sand">
+      <div class="container section">
+        <h2 data-i18n="sectors_title">Sectors I've worked with</h2>
+        <p class="sub" data-i18n="sectors_sub">Real operations, each with its own rules and bottlenecks.</p>
+        <ul class="sectors">
+          <li data-i18n="sec1">Restaurants</li>
+          <li data-i18n="sec2">Retail shops</li>
+          <li data-i18n="sec3">Health centers</li>
+          <li data-i18n="sec4">Meat-processing industry</li>
+          <li data-i18n="sec5">Schools</li>
+          <li data-i18n="sec6">Accounting & tax</li>
+          <li data-i18n="sec7">B2B companies</li>
+          <li data-i18n="sec8">Marketing agencies</li>
+          <li data-i18n="sec9">SaaS startups</li>
+        </ul>
+      </div>
+    </section>
+
     <!-- PORTFOLIO -->
     <section id="portfolio" class="container section">
       <h2 data-i18n="portfolio_title">Cases from the portfolio</h2>
-      <p class="sub" data-i18n="portfolio_sub">Eight delivered projects, from AI bots to full ERPs. The complete deck is in the PDF.</p>
+      <p class="sub" data-i18n="portfolio_sub">Eleven real projects, from AI bots to full ERPs. The complete deck is in the PDF.</p>
 
-      <div class="card lift reveal portfolio-main">
+      <div class="card reveal portfolio-main">
         <div>
           <h3 data-i18n="portfolio_deck_title">Technical Portfolio 2026 (PDF)</h3>
           <p class="small" data-i18n="portfolio_deck_desc">Automation, AI and custom systems: challenge, solution and impact for each project.</p>
@@ -301,8 +392,16 @@
         <a class="btn primary" href="docs/portfolio/pmrstudio_portfolio_2026.pdf" target="_blank" rel="noopener" data-i18n="portfolio_btn">Download PDF</a>
       </div>
 
+      <div class="filters" role="group" aria-label="Filter cases">
+        <button class="filter" type="button" data-filter="all" aria-pressed="true" data-i18n="flt_all">All</button>
+        <button class="filter" type="button" data-filter="ai" aria-pressed="false" data-i18n="flt_ai">AI & bots</button>
+        <button class="filter" type="button" data-filter="auto" aria-pressed="false" data-i18n="flt_auto">Automation & data</button>
+        <button class="filter" type="button" data-filter="sys" aria-pressed="false" data-i18n="flt_sys">Systems & ERPs</button>
+        <button class="filter" type="button" data-filter="web" aria-pressed="false" data-i18n="flt_web">Web & content</button>
+      </div>
+
       <div class="thumbs">
-        <article class="card lift reveal thumb case-featured">
+        <article class="card lift reveal thumb case-featured" data-cat="ai auto">
           <img class="case-img" src="assets/img/cases/bots-ia.jpg" alt="AI bots & APIs" loading="lazy" width="960" height="540" />
           <span class="case-tech">OpenAI · Gemini · Claude · Python · n8n · Make</span>
           <h4 data-i18n="c1_t">AI bots & APIs</h4>
@@ -310,7 +409,7 @@
           <span class="impact" data-i18n="c1_i">−70% operational load · 24/7 attention</span>
         </article>
 
-        <article class="card lift reveal thumb">
+        <article class="card lift reveal thumb" data-cat="auto">
           <img class="case-img" src="assets/img/cases/planillas.jpg" alt="Spreadsheet Rescue" loading="lazy" width="960" height="540" />
           <span class="case-tech">Excel · VBA · Google Sheets</span>
           <h4 data-i18n="c2_t">Spreadsheet Rescue</h4>
@@ -318,7 +417,7 @@
           <span class="impact" data-i18n="c2_i">+12 h/week saved · 0% entry errors</span>
         </article>
 
-        <article class="card lift reveal thumb">
+        <article class="card lift reveal thumb" data-cat="sys auto">
           <img class="case-img" src="assets/img/cases/asistencia-qr.jpg" alt="QR attendance system" loading="lazy" width="960" height="540" />
           <span class="case-tech">Web app · QR · WhatsApp API</span>
           <h4 data-i18n="c3_t">QR attendance system</h4>
@@ -330,7 +429,7 @@
           </div>
         </article>
 
-        <article class="card lift reveal thumb">
+        <article class="card lift reveal thumb" data-cat="sys">
           <img class="case-img" src="assets/img/cases/erp-frigorifico.jpg" alt="Meat-processing plant ERP" loading="lazy" width="960" height="540" />
           <span class="case-tech">PHP · MySQL · JS</span>
           <h4 data-i18n="c4_t">Meat-processing plant ERP</h4>
@@ -338,7 +437,7 @@
           <span class="impact" data-i18n="c4_i">−40% administrative time · real-time stock</span>
         </article>
 
-        <article class="card lift reveal thumb">
+        <article class="card lift reveal thumb" data-cat="sys">
           <img class="case-img" src="assets/img/cases/erp-comercial.jpg" alt="Retail ERP ControlInventarios" loading="lazy" width="960" height="540" />
           <span class="case-tech">PHP · MySQL · JS</span>
           <h4 data-i18n="c5_t">Retail ERP · ControlInventarios</h4>
@@ -350,7 +449,7 @@
           </div>
         </article>
 
-        <article class="card lift reveal thumb">
+        <article class="card lift reveal thumb" data-cat="auto">
           <img class="case-img" src="assets/img/cases/control-temperatura.jpg" alt="Temperature control platform" loading="lazy" width="960" height="540" />
           <span class="case-tech">PHP · JS · SENASA</span>
           <h4 data-i18n="c6_t">Temperature control platform</h4>
@@ -358,7 +457,7 @@
           <span class="impact" data-i18n="c6_i">Processing in seconds · zero manual entry</span>
         </article>
 
-        <article class="card lift reveal thumb">
+        <article class="card lift reveal thumb" data-cat="auto sys">
           <img class="case-img" src="assets/img/cases/contable-sat.jpg" alt="SAT accounting platform" loading="lazy" width="960" height="540" />
           <span class="case-tech">PHP · JS · CFDI</span>
           <h4 data-i18n="c7_t">SAT accounting platform</h4>
@@ -370,13 +469,70 @@
           </div>
         </article>
 
-        <article class="card lift reveal thumb">
+        <article class="card lift reveal thumb" data-cat="web">
           <img class="case-img" src="assets/img/cases/ecommerce-b2b.jpg" alt="E-commerce & B2B web" loading="lazy" width="960" height="540" />
           <span class="case-tech">WordPress · WooCommerce · Analytics</span>
           <h4 data-i18n="c8_t">E-commerce & B2B web</h4>
           <p class="small" data-i18n="c8_d">Full build of produccionsrl.com: mobile-friendly commercial catalog, load-speed optimization and a structure designed for B2B/B2C conversion.</p>
           <span class="impact" data-i18n="c8_i">100% self-managed by the client's team</span>
         </article>
+
+        <article class="card lift reveal thumb" data-cat="auto">
+          <div class="case-cover" aria-hidden="true">100%</div>
+          <span class="case-tech" data-i18n="c9_k">Digitization · Traceability · Audits</span>
+          <h4 data-i18n="c9_t">Industrial digitization · meat production plant</h4>
+          <p class="small" data-i18n="c9_d">Quality control and traceability lived in scattered manual logs. I led the standardization and digitization of records, from paper to structured digital systems.</p>
+          <span class="impact" data-i18n="c9_i">Faster reporting · 100% audit transparency</span>
+        </article>
+
+        <article class="card lift reveal thumb" data-cat="auto">
+          <div class="case-cover cv2" aria-hidden="true">−40%</div>
+          <span class="case-tech" data-i18n="c10_k">File architecture · Permissions · Naming</span>
+          <h4 data-i18n="c10_t">Digital asset restructuring · marketing agency</h4>
+          <p class="small" data-i18n="c10_d">Critical files were scattered across personal drives and WeTransfer links. I designed a centralized structure with strict naming rules and hierarchical permissions.</p>
+          <span class="impact" data-i18n="c10_i">−40% file search time · zero duplicate versions</span>
+        </article>
+
+        <article class="card lift reveal thumb" data-cat="web">
+          <div class="case-cover cv3" aria-hidden="true">ES · EN · IT</div>
+          <span class="case-tech" data-i18n="c11_k">Localization · ES / EN / IT</span>
+          <h4 data-i18n="c11_t">Trilingual launch · SaaS startup</h4>
+          <p class="small" data-i18n="c11_d">A US startup launching in Spain and Italy had machine-translated content that sounded cold. I localized landing pages and sales emails, adapting the tone to each market.</p>
+          <span class="impact" data-i18n="c11_i">One consistent brand voice in three languages</span>
+        </article>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="tone-sand">
+      <div class="container section">
+        <div class="about">
+          <aside class="card reveal about-card">
+            <div class="about-mono" aria-hidden="true">PMR</div>
+            <h3>Pedro M. Ramón</h3>
+            <p class="about-role">Full Stack & AI Automation</p>
+            <p class="about-loc" data-i18n="contact_loc">Mendoza, Argentina (GMT/UTC -03)</p>
+            <ul class="langbars">
+              <li><b data-i18n="ln_es">Spanish</b><em data-i18n="lvl_native">Native</em><i style="--w:100%"></i></li>
+              <li><b data-i18n="ln_en">English</b><em>C2</em><i style="--w:94%"></i></li>
+              <li><b data-i18n="ln_it">Italian</b><em>C1</em><i style="--w:80%"></i></li>
+              <li><b data-i18n="ln_pt">Portuguese</b><em>B1</em><i style="--w:50%"></i></li>
+            </ul>
+          </aside>
+
+          <div class="about-copy">
+            <span class="kicker" data-i18n="about_tag">Who's behind PMR Studio</span>
+            <h2 data-i18n="about_title">Not just a coder: I know how operations really run.</h2>
+            <p class="big" data-i18n="about_p1">I'm Pedro M. Ramón, founder of PMR Studio. I combine full stack development and AI automation with real-world experience in operational control and quality assurance.</p>
+            <p data-i18n="about_p2">I don't just organize your files: I build the digital infrastructure so your business can scale without the chaos.</p>
+
+            <div class="why">
+              <div class="card reveal"><strong data-i18n="why1_t">Operational vision</strong><p data-i18n="why1_d">I understand logistics, quality and business operations, not only code.</p></div>
+              <div class="card reveal"><strong data-i18n="why2_t">Robust stack</strong><p data-i18n="why2_d">PHP, MySQL, Python and automation tools chosen for long-term solutions.</p></div>
+              <div class="card reveal"><strong data-i18n="why3_t">Four languages</strong><p data-i18n="why3_d">Smooth work with teams in Spanish, English, Italian and Portuguese.</p></div>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -447,24 +603,26 @@
     </section>
 
     <!-- PROCESS -->
-    <section id="process" class="container section">
-      <h2 data-i18n="process_title">How we work</h2>
-      <p class="sub" data-i18n="process_sub">Agile deliveries, without friction.</p>
+    <section id="process" class="tone-sand">
+      <div class="container section">
+        <h2 data-i18n="process_title">How we work</h2>
+        <p class="sub" data-i18n="process_sub">Agile deliveries, without friction.</p>
 
-      <ol class="steps">
-        <li>
-          <strong data-i18n="p1_b">1. Diagnosis & design:</strong>
-          <span data-i18n="p1">a quick survey of your current flow to find the bottlenecks before writing a single line of code.</span>
-        </li>
-        <li>
-          <strong data-i18n="p2_b">2. Iterative development:</strong>
-          <span data-i18n="p2">agile build with visible progress from the first week, tests in a real environment and fluid communication (ES / EN C2 / IT / PT).</span>
-        </li>
-        <li>
-          <strong data-i18n="p3_b">3. Turnkey delivery:</strong>
-          <span data-i18n="p3">go-live, clear documentation and training so your team uses the tool from day one.</span>
-        </li>
-      </ol>
+        <ol class="steps">
+          <li class="reveal">
+            <strong data-i18n="p1_b">1. Diagnosis & design:</strong>
+            <span data-i18n="p1">a quick survey of your current flow to find the bottlenecks before writing a single line of code.</span>
+          </li>
+          <li class="reveal">
+            <strong data-i18n="p2_b">2. Iterative development:</strong>
+            <span data-i18n="p2">agile build with visible progress from the first week, tests in a real environment and fluid communication (ES / EN C2 / IT / PT).</span>
+          </li>
+          <li class="reveal">
+            <strong data-i18n="p3_b">3. Turnkey delivery:</strong>
+            <span data-i18n="p3">go-live, clear documentation and training so your team uses the tool from day one.</span>
+          </li>
+        </ol>
+      </div>
     </section>
 
     <!-- FAQ -->
@@ -505,10 +663,22 @@
       </div>
     </section>
 
+    <!-- FINAL CTA -->
+    <section class="final">
+      <div class="container">
+        <h2 data-i18n="final_title">Ready to professionalize your operation?</h2>
+        <p data-i18n="final_sub">Tell me your bottleneck and I'll reply within 24 hours with the smallest useful first step.</p>
+        <div class="cta">
+          <a class="btn primary" href="https://wa.me/5492617624783" target="_blank" rel="noopener" data-i18n="cta_whatsapp">Message on WhatsApp</a>
+          <a class="btn" href="mailto:info@pedromramon.com" data-i18n="cta_email">Email</a>
+        </div>
+      </div>
+    </section>
+
     <!-- CONTACT -->
     <section id="contact" class="container section">
       <h2 data-i18n="contact_title">Contact</h2>
-      <p data-i18n="contact_desc">Tell me what you want to automate, the tools you use today and your timeline. I'll reply with a simple plan and the best starting option.</p>
+      <p class="sub" data-i18n="contact_desc">Tell me what you want to automate, the tools you use today and your timeline. I'll reply with a simple plan and the best starting option.</p>
 
       <div class="contact-grid">
         <div class="card lift reveal">
@@ -590,20 +760,43 @@
     </dialog>
   </main>
 
-  <footer class="container footer">
-    <small>
-      © <span id="year"></span>
-      <span data-i18n="footer">PMR Studio · AI automation & custom systems</span>
-      <span> · </span>
-      <a href="legal/privacy.html" data-i18n="footer_privacy">Privacy</a>
-      <span> · </span>
-      <a href="legal/terms.html" data-i18n="footer_terms">Terms</a>
-    </small>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="foot-grid">
+        <div>
+          <div class="foot-brand">PMR <span>Studio</span></div>
+          <p data-i18n="foot_tag">AI bots, automation and custom systems. Built in Mendoza, Argentina. Remote, in four languages.</p>
+        </div>
+        <div>
+          <h4 data-i18n="foot_nav">Sections</h4>
+          <ul>
+            <li><a href="#ai" data-i18n="nav_ai">AI bots</a></li>
+            <li><a href="#services" data-i18n="nav_services">Services</a></li>
+            <li><a href="#portfolio" data-i18n="nav_portfolio">Cases</a></li>
+            <li><a href="#tiers" data-i18n="nav_tiers">Pricing</a></li>
+            <li><a href="#faq" data-i18n="nav_faq">FAQ</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 data-i18n="contact_title">Contact</h4>
+          <ul>
+            <li><a href="https://wa.me/5492617624783" target="_blank" rel="noopener">WhatsApp · +54 9 2617 62 4783</a></li>
+            <li><a href="mailto:info@pedromramon.com">info@pedromramon.com</a></li>
+            <li data-i18n="pay_v">PayPal · Skrill · Crypto (USDT, USDC, DAI)</li>
+          </ul>
+        </div>
+      </div>
+      <div class="foot-bottom">
+        <span>© <span id="year"></span> <span data-i18n="footer">PMR Studio · AI automation & custom systems</span></span>
+        <span><a href="legal/privacy.html" data-i18n="footer_privacy">Privacy</a> · <a href="legal/terms.html" data-i18n="footer_terms">Terms</a></span>
+      </div>
+    </div>
   </footer>
 
   <!-- Scripts -->
-  <script src="assets/js/i18n.js?v=20261129" defer></script>
+  <script src="assets/js/i18n.js?v=20261206" defer></script>
   <script src="assets/js/main.js?v=20261127" defer></script>
+  <script src="assets/js/fx.js?v=20261206" defer></script>
   <script src="assets/js/chatbot.js?v=20261129" defer></script>
   <script src="assets/js/pdf-preview.js?v=2026-01-10" defer></script>
 </body>
