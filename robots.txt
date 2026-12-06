@@ -13,4 +13,4 @@ Disallow: /*.old$
 Disallow: /*.tmp$
 Disallow: /*.log$
 
-Sitemap: https://pmrstudio.site/sitemap.xml
+Sitemap: https://pmr-studio.com/sitemap.xml

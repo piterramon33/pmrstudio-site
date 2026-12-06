@@ -1,6 +1,6 @@
 # PMR Studio — sitio web
 
-Sitio estático (HTML, CSS y JavaScript, sin build) de PMR Studio, publicado en https://pmrstudio.site.
+Sitio estático (HTML, CSS y JavaScript, sin build) de PMR Studio, publicado en https://pmr-studio.com.
 Copia de https://pmr-studio.com.
 
 ## Estructura
@@ -10,4 +10,4 @@ Copia de https://pmr-studio.com.
 - `docs/portfolio/`: PDFs y vistas previas del portafolio
 
 ## Publicar
-Comprimir el contenido de la carpeta en un .zip y subirlo a la raíz pública (`public_html`) de pmrstudio.site en Hostinger.
+Comprimir el contenido de la carpeta en un .zip y subirlo a la raíz pública (`public_html`) de pmr-studio.com en Hostinger.
