@@ -1482,3 +1482,8 @@ html, body{ overflow-x:clip; }
   .fx .phone-chat [data-step]{ opacity:1; transform:none; transition:none; }
   .home .lift:hover, .home .btn:hover{ transform:none; }
 }
+
+/* 10 cases: last card closes the grid */
+.case-wide{ grid-column:span 2; }
+.case-wide .case-cover{ aspect-ratio:32/9; }
+@media (max-width:980px){ .case-wide{ grid-column:auto; } .case-wide .case-cover{ aspect-ratio:16/9; } }
