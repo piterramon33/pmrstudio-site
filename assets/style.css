@@ -1495,7 +1495,7 @@ html, body{ overflow-x:clip; }
 .lab-card p.small{ margin:0; }
 .lab-link{ margin-top:auto; padding-top:6px; font-weight:700; font-size:14px; color:var(--accent2); text-decoration:none; }
 .lab-link:hover{ text-decoration:underline; }
-.lab-more{ margin-top:18px; max-width:none; width:100%; }
+.faq.lab-more, .home .faq.lab-more{ margin-top:18px; max-width:none; width:100%; }
 .lab-more details{ max-width:none; width:100%; }
 .lab-list{ display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:8px; margin:0; padding:4px 16px 18px; list-style:none; }
 .lab-list a{ display:flex; align-items:center; justify-content:space-between; gap:10px; padding:9px 12px; border:1px solid var(--line); border-radius:10px; background:var(--bg2); color:var(--text); font-size:14px; text-decoration:none; }
