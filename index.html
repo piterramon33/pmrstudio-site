@@ -51,7 +51,7 @@
   }
   </script>
 
-  <link rel="stylesheet" href="assets/style.css?v=20261207" />
+  <link rel="stylesheet" href="assets/style.css?v=20261221" />
 </head>
 
 <body class="home">
@@ -495,6 +495,118 @@
       </div>
     </section>
 
+    <!-- LAB: repos públicos de GitHub (proyectos propios, datos de ejemplo). Se genera con lab_data.py -->
+    <section id="lab" class="container section">
+      <h2 data-i18n="lab_h">Lab</h2>
+      <p class="sub" data-i18n="lab_sub">Open source on my GitHub: my own AI, agent, bot and cloud projects. They run on sample or fictional data; they are not client work.</p>
+      <div class="lab-grid">
+        <article class="card lift reveal lab-card">
+          <span class="case-tech">Python · FastAPI · Redis</span>
+          <h4>Production RAG API</h4>
+          <p class="small" data-i18n="lab1_d">A RAG API built to be operated: streamed answers with citations, Redis caching, tracing, rate limits and a quality, latency and cost dashboard.</p>
+          <a class="lab-link" href="https://github.com/piterramon33/production-rag-api" target="_blank" rel="noopener"><span data-i18n="lab_gh">View on GitHub</span> →</a>
+        </article>
+        <article class="card lift reveal lab-card">
+          <span class="case-tech">Python · RAG · SQL</span>
+          <h4>Agentic RAG Research Assistant</h4>
+          <p class="small" data-i18n="lab2_d">An agent splits the question into sub-questions, picks the source (documents, SQL or web), grades the evidence and answers with citations, under step and cost limits.</p>
+          <a class="lab-link" href="https://github.com/piterramon33/agentic-rag-research-assistant" target="_blank" rel="noopener"><span data-i18n="lab_gh">View on GitHub</span> →</a>
+        </article>
+        <article class="card lift reveal lab-card">
+          <span class="case-tech">Python · FastAPI · Qdrant</span>
+          <h4>Enterprise Knowledge Base</h4>
+          <p class="small" data-i18n="lab3_d">A knowledge base where each person only gets answers from documents they may read: permissions at retrieval, tenant isolation and an audit log.</p>
+          <a class="lab-link" href="https://github.com/piterramon33/enterprise-knowledge-base" target="_blank" rel="noopener"><span data-i18n="lab_gh">View on GitHub</span> →</a>
+        </article>
+        <article class="card lift reveal lab-card">
+          <span class="case-tech">LangGraph · Claude · Celery</span>
+          <h4>Agent Orchestrator</h4>
+          <p class="small" data-i18n="lab4_d">A plan → act → reflect agent on LangGraph and Claude, with typed tools, human approval and a step log you can replay.</p>
+          <a class="lab-link" href="https://github.com/piterramon33/agent-orchestrator" target="_blank" rel="noopener"><span data-i18n="lab_gh">View on GitHub</span> →</a>
+        </article>
+        <article class="card lift reveal lab-card">
+          <span class="case-tech">Claude · PostgreSQL · sqlglot</span>
+          <h4>Text-to-SQL Guardrails</h4>
+          <p class="small" data-i18n="lab5_d">Plain-language questions to read-only SQL: sqlglot validation, a dry run on a sandbox copy and a pause when the model is not sure.</p>
+          <a class="lab-link" href="https://github.com/piterramon33/text-to-sql-guardrails" target="_blank" rel="noopener"><span data-i18n="lab_gh">View on GitHub</span> →</a>
+        </article>
+        <article class="card lift reveal lab-card">
+          <span class="case-tech">MCP · Python · SQLite</span>
+          <h4>Distribuidora MCP</h4>
+          <p class="small" data-i18n="lab6_d">An MCP server for a fictional food distributor: Claude queries stock, orders and sales, and adjusts stock only after a double confirmation.</p>
+          <a class="lab-link" href="https://github.com/piterramon33/distribuidora-mcp" target="_blank" rel="noopener"><span data-i18n="lab_gh">View on GitHub</span> →</a>
+        </article>
+        <article class="card lift reveal lab-card">
+          <span class="case-tech">FastAPI · LangChain · Chroma</span>
+          <h4>Support Chatbot Guardrails</h4>
+          <p class="small" data-i18n="lab7_d">A support chatbot that answers from help-center articles and cites them, refuses unsafe requests and hands over to a person with a summary. The sample company is fictional.</p>
+          <a class="lab-link" href="https://github.com/piterramon33/support-chatbot-guardrails" target="_blank" rel="noopener"><span data-i18n="lab_gh">View on GitHub</span> →</a>
+        </article>
+        <article class="card lift reveal lab-card">
+          <span class="case-tech">FastAPI · Chroma · WhatsApp</span>
+          <h4>Bodega Chatbot Mendoza</h4>
+          <p class="small" data-i18n="lab8_d">A demo RAG chatbot for a fictional Mendoza winery: it answers about wines and visits, takes booking requests and runs on Telegram and WhatsApp.</p>
+          <a class="lab-link" href="https://github.com/piterramon33/bodega-chatbot-mendoza" target="_blank" rel="noopener"><span data-i18n="lab_gh">View on GitHub</span> →</a>
+        </article>
+        <article class="card lift reveal lab-card">
+          <span class="case-tech">PHP · MySQL · Claude</span>
+          <h4>PMR Diagnóstico IA</h4>
+          <p class="small" data-i18n="lab9_d">A web tool that builds a preliminary AI-adoption assessment for small businesses from 8 questions, generates a PDF and stores the contact with consent.</p>
+          <a class="lab-link" href="https://github.com/piterramon33/pmr-diagnostico-ia" target="_blank" rel="noopener"><span data-i18n="lab_gh">View on GitHub</span> →</a>
+        </article>
+        <article class="card lift reveal lab-card">
+          <span class="case-tech">Python · Azure AI · Excel</span>
+          <h4>Remitos a Excel</h4>
+          <p class="small" data-i18n="lab10_d">Supplier invoices and delivery notes as PDFs or photos come out as one tidy Excel workbook, using Azure AI Document Intelligence and a mock mode that runs without an Azure account.</p>
+          <a class="lab-link" href="https://github.com/piterramon33/remitos-a-excel" target="_blank" rel="noopener"><span data-i18n="lab_gh">View on GitHub</span> →</a>
+        </article>
+        <article class="card lift reveal lab-card">
+          <span class="case-tech">JavaScript · CPU · Kernel</span>
+          <h4>PampaOS</h4>
+          <p class="small" data-i18n="lab11_d">My own operating system on my own processor, emulated in the browser: CPU, assembler and kernel written from scratch, with no third-party libraries.</p>
+          <a class="lab-link" href="https://github.com/piterramon33/pampaos" target="_blank" rel="noopener"><span data-i18n="lab_gh">View on GitHub</span> →</a>
+        </article>
+        <article class="card lift reveal lab-card">
+          <span class="case-tech">Azure Functions · Python · Telegram</span>
+          <h4>Azure Cost Guard</h4>
+          <p class="small" data-i18n="lab12_d">An Azure Function that checks spend every day, reports on Telegram and, if the budget is exceeded, stops the resources in the groups you tagged.</p>
+          <a class="lab-link" href="https://github.com/piterramon33/azure-cost-guard" target="_blank" rel="noopener"><span data-i18n="lab_gh">View on GitHub</span> →</a>
+        </article>
+      </div>
+      <div class="faq lab-more">
+        <details>
+          <summary><span><span data-i18n="lab_more">See all repositories</span> (+24)</span></summary>
+          <ul class="lab-list">
+            <li><a href="https://github.com/piterramon33/multimodal-rag" target="_blank" rel="noopener"><span>multimodal-rag</span><small>RAG</small></a></li>
+            <li><a href="https://github.com/piterramon33/medical-rag-assistant" target="_blank" rel="noopener"><span>medical-rag-assistant</span><small>RAG</small></a></li>
+            <li><a href="https://github.com/piterramon33/hybrid-search-rag" target="_blank" rel="noopener"><span>hybrid-search-rag</span><small>RAG</small></a></li>
+            <li><a href="https://github.com/piterramon33/hybrid-search-engine" target="_blank" rel="noopener"><span>hybrid-search-engine</span><small>Search</small></a></li>
+            <li><a href="https://github.com/piterramon33/rag-azure" target="_blank" rel="noopener"><span>rag-azure</span><small>RAG · Azure</small></a></li>
+            <li><a href="https://github.com/piterramon33/devrag" target="_blank" rel="noopener"><span>devrag</span><small>RAG</small></a></li>
+            <li><a href="https://github.com/piterramon33/rag-retrieval-lab" target="_blank" rel="noopener"><span>rag-retrieval-lab</span><small>RAG · Eval</small></a></li>
+            <li><a href="https://github.com/piterramon33/rag-evaluation-dashboard" target="_blank" rel="noopener"><span>rag-evaluation-dashboard</span><small>Eval</small></a></li>
+            <li><a href="https://github.com/piterramon33/eval-dataset-generator" target="_blank" rel="noopener"><span>eval-dataset-generator</span><small>Eval</small></a></li>
+            <li><a href="https://github.com/piterramon33/rag-over-your-docs" target="_blank" rel="noopener"><span>rag-over-your-docs</span><small>RAG</small></a></li>
+            <li><a href="https://github.com/piterramon33/codebase-qa-assistant" target="_blank" rel="noopener"><span>codebase-qa-assistant</span><small>RAG · Code</small></a></li>
+            <li><a href="https://github.com/piterramon33/chat-with-your-database" target="_blank" rel="noopener"><span>chat-with-your-database</span><small>Text-to-SQL</small></a></li>
+            <li><a href="https://github.com/piterramon33/invoice-extractor" target="_blank" rel="noopener"><span>invoice-extractor</span><small>Docs</small></a></li>
+            <li><a href="https://github.com/piterramon33/AI_due_diligence_copilot" target="_blank" rel="noopener"><span>AI_due_diligence_copilot</span><small>RAG</small></a></li>
+            <li><a href="https://github.com/piterramon33/long-horizon-agent" target="_blank" rel="noopener"><span>long-horizon-agent</span><small>Agents</small></a></li>
+            <li><a href="https://github.com/piterramon33/langgraph-multiagent-failures" target="_blank" rel="noopener"><span>langgraph-multiagent-failures</span><small>Agents</small></a></li>
+            <li><a href="https://github.com/piterramon33/llmops-semantic-cache" target="_blank" rel="noopener"><span>llmops-semantic-cache</span><small>LLMOps</small></a></li>
+            <li><a href="https://github.com/piterramon33/lora-finetuning-pipeline" target="_blank" rel="noopener"><span>lora-finetuning-pipeline</span><small>Fine-tuning</small></a></li>
+            <li><a href="https://github.com/piterramon33/serve-open-model" target="_blank" rel="noopener"><span>serve-open-model</span><small>LLMOps</small></a></li>
+            <li><a href="https://github.com/piterramon33/pcap-ai-analyzer" target="_blank" rel="noopener"><span>pcap-ai-analyzer</span><small>Network · AI</small></a></li>
+            <li><a href="https://github.com/piterramon33/turnos-bot" target="_blank" rel="noopener"><span>turnos-bot</span><small>Bot · PHP</small></a></li>
+            <li><a href="https://github.com/piterramon33/calculadoraspyme" target="_blank" rel="noopener"><span>calculadoraspyme</span><small>Web</small></a></li>
+            <li><a href="https://github.com/piterramon33/azure-lab" target="_blank" rel="noopener"><span>azure-lab</span><small>Terraform</small></a></li>
+            <li><a href="https://github.com/piterramon33/azure-deploy-pipeline" target="_blank" rel="noopener"><span>azure-deploy-pipeline</span><small>Bicep · CI/CD</small></a></li>
+          </ul>
+        </details>
+      </div>
+      <p class="lab-foot"><a class="btn primary" href="https://github.com/piterramon33" target="_blank" rel="noopener" data-i18n="lab_all">Full GitHub profile</a></p>
+    </section>
+
     <!-- ABOUT -->
     <section id="about" class="tone-sand">
       <div class="container section">
@@ -786,7 +898,7 @@
   </footer>
 
   <!-- Scripts -->
-  <script src="assets/js/i18n.js?v=20261208" defer></script>
+  <script src="assets/js/i18n.js?v=20261221" defer></script>
   <script src="assets/js/main.js?v=20261127" defer></script>
   <script src="assets/js/fx.js?v=20261206" defer></script>
   <script src="assets/js/chatbot.js?v=20261206" defer></script>
