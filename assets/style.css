@@ -1505,3 +1505,6 @@ html, body{ overflow-x:clip; }
 .lab-foot{ margin:18px 0 0; }
 @media (max-width:980px){ .lab-grid, .lab-list{ grid-template-columns:repeat(2,minmax(0,1fr)); } }
 @media (max-width:620px){ .lab-grid, .lab-list{ grid-template-columns:1fr; } }
+
+.lab-media{ margin:0 0 14px; border-radius:12px; overflow:hidden; border:1px solid var(--line); }
+.lab-media img{ display:block; width:100%; height:auto; }
