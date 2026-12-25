@@ -1508,3 +1508,5 @@ html, body{ overflow-x:clip; }
 
 .lab-media{ margin:0 0 14px; border-radius:12px; overflow:hidden; border:1px solid var(--line); }
 .lab-media img{ display:block; width:100%; height:auto; }
+.lab-list a img{ flex:none; width:36px; height:36px; border-radius:8px; }
+.lab-list a span{ flex:1; }
