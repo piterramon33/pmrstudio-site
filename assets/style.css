@@ -1510,3 +1510,6 @@ html, body{ overflow-x:clip; }
 .lab-media img{ display:block; width:100%; height:auto; }
 .lab-list a img{ flex:none; width:36px; height:36px; border-radius:8px; }
 .lab-list a span{ flex:1; }
+
+/* Lab: si queda una sola tarjeta en la última fila, va al centro */
+@media (min-width:981px){ .lab-grid > :last-child:nth-child(3n+1){ grid-column:2; } }
