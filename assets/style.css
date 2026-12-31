@@ -1513,3 +1513,10 @@ html, body{ overflow-x:clip; }
 
 /* Lab: si queda una sola tarjeta en la última fila, va al centro */
 @media (min-width:981px){ .lab-grid > :last-child:nth-child(3n+1){ grid-column:2; } }
+
+/* Package buttons (2026-12-31) */
+.pack-cta{ margin-top:auto; align-self:stretch; justify-content:center; text-align:center; font-size:14px; }
+.pack-meta + .pack-cta{ margin-top:0; }
+.home .pack .pack-cta{ padding:10px 14px; }
+.home .pack.tier-highlight .pack-cta{ background:var(--lime); border-color:var(--lime); color:var(--ink); font-weight:700; }
+.home .pack:not(.tier-highlight) .pack-cta:hover{ background:var(--ink); border-color:var(--ink); color:var(--lime); }

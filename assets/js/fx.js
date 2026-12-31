@@ -117,3 +117,23 @@
     }, { passive: true });
   });
 })();
+
+/* Package buttons: WhatsApp link with a prefilled message in the active language */
+(function () {
+  "use strict";
+  function update() {
+    try {
+      var lang = document.documentElement.lang || "en";
+      var all = window.PMR_I18N || {};
+      var tpl = (all[lang] && all[lang].pk_wa) || (all.en && all.en.pk_wa) || "";
+      var links = document.querySelectorAll("a[data-wa-pack]");
+      for (var i = 0; i < links.length; i++) {
+        var a = links[i];
+        var base = a.getAttribute("href").split("?")[0];
+        a.setAttribute("href", tpl ? base + "?text=" + encodeURIComponent(tpl.replace("{pack}", a.getAttribute("data-wa-pack"))) : base);
+      }
+    } catch (e) { console.error("fx pack links failed:", e); }
+  }
+  document.addEventListener("pmr:langchange", update);
+  update();
+})();

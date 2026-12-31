@@ -6,6 +6,8 @@
    ===================================================== */
 window.PMR_I18N = {
   en: {
+    pk_cta: "Ask for this package",
+    pk_wa: "Hi Pedro! I'm interested in the {pack} package.",
     // 2026-12 redesign
     hero_demo_label: "Illustrative demo",
     demo_name: "Your business",
@@ -241,12 +243,12 @@ window.PMR_I18N = {
 
     process_title: "How we work",
     process_sub: "Agile deliveries, without friction.",
-    p1_b: "1. Diagnosis & design:",
-    p1: "a quick survey of your current flow to find the bottlenecks before writing a single line of code.",
-    p2_b: "2. Iterative development:",
-    p2: "agile build with visible progress from the first week, tests in a real environment and fluid communication (ES / EN C2 / IT / PT).",
-    p3_b: "3. Turnkey delivery:",
-    p3: "go-live, clear documentation and training so your team uses the tool from day one.",
+    p1_b: "Diagnosis & design",
+    p1: "A quick survey of your current flow to find the bottlenecks before writing a single line of code.",
+    p2_b: "Iterative development",
+    p2: "Agile build with visible progress from the first week, tests in a real environment and fluid communication (ES / EN C2 / IT / PT).",
+    p3_b: "Turnkey delivery",
+    p3: "Go-live, clear documentation and training so your team uses the tool from day one.",
 
     faq_title: "FAQ",
     faq_sub: "Quick answers. Share your context and I'll propose a minimal plan.",
@@ -293,6 +295,8 @@ window.PMR_I18N = {
   },
 
   es: {
+    pk_cta: "Quiero este paquete",
+    pk_wa: "¡Hola Pedro! Me interesa el paquete {pack}.",
     // 2026-12 redesign
     hero_demo_label: "Demo ilustrativa",
     demo_name: "Tu negocio",
@@ -528,12 +532,12 @@ window.PMR_I18N = {
 
     process_title: "Cómo trabajamos",
     process_sub: "Entregas ágiles y sin fricción.",
-    p1_b: "1. Diagnóstico y diseño:",
-    p1: "relevamiento rápido de tu flujo actual para detectar cuellos de botella antes de escribir una sola línea de código.",
-    p2_b: "2. Desarrollo iterativo:",
-    p2: "construcción ágil con avances visibles desde la primera semana, pruebas en entorno real y comunicación fluida (ES / EN C2 / IT / PT).",
-    p3_b: "3. Entrega llave en mano:",
-    p3: "puesta en producción, documentación clara y capacitación para que tu equipo use la herramienta desde el día uno.",
+    p1_b: "Diagnóstico y diseño",
+    p1: "Relevamiento rápido de tu flujo actual para detectar cuellos de botella antes de escribir una sola línea de código.",
+    p2_b: "Desarrollo iterativo",
+    p2: "Construcción ágil con avances visibles desde la primera semana, pruebas en entorno real y comunicación fluida (ES / EN C2 / IT / PT).",
+    p3_b: "Entrega llave en mano",
+    p3: "Puesta en producción, documentación clara y capacitación para que tu equipo use la herramienta desde el día uno.",
 
     faq_title: "FAQ",
     faq_sub: "Respuestas rápidas. Contame tu contexto y te propongo un plan mínimo.",
@@ -580,6 +584,8 @@ window.PMR_I18N = {
   },
 
   it: {
+    pk_cta: "Voglio questo pacchetto",
+    pk_wa: "Ciao Pedro! Mi interessa il pacchetto {pack}.",
     // 2026-12 redesign
     hero_demo_label: "Demo illustrativa",
     demo_name: "La tua attività",
@@ -815,12 +821,12 @@ window.PMR_I18N = {
 
     process_title: "Come lavoriamo",
     process_sub: "Consegne agili e senza attriti.",
-    p1_b: "1. Diagnosi e progettazione:",
-    p1: "analisi rapida del tuo flusso attuale per individuare i colli di bottiglia prima di scrivere una sola riga di codice.",
-    p2_b: "2. Sviluppo iterativo:",
-    p2: "costruzione agile con progressi visibili dalla prima settimana, test in ambiente reale e comunicazione fluida (ES / EN C2 / IT / PT).",
-    p3_b: "3. Consegna chiavi in mano:",
-    p3: "messa in produzione, documentazione chiara e formazione perché il tuo team usi lo strumento dal primo giorno.",
+    p1_b: "Diagnosi e progettazione",
+    p1: "Analisi rapida del tuo flusso attuale per individuare i colli di bottiglia prima di scrivere una sola riga di codice.",
+    p2_b: "Sviluppo iterativo",
+    p2: "Costruzione agile con progressi visibili dalla prima settimana, test in ambiente reale e comunicazione fluida (ES / EN C2 / IT / PT).",
+    p3_b: "Consegna chiavi in mano",
+    p3: "Messa in produzione, documentazione chiara e formazione perché il tuo team usi lo strumento dal primo giorno.",
 
     faq_title: "FAQ",
     faq_sub: "Risposte rapide. Dammi il tuo contesto e ti propongo un piano minimo.",
@@ -867,6 +873,8 @@ window.PMR_I18N = {
   },
 
   pt: {
+    pk_cta: "Quero este pacote",
+    pk_wa: "Oi Pedro! Tenho interesse no pacote {pack}.",
     // 2026-12 redesign
     hero_demo_label: "Demo ilustrativa",
     demo_name: "Seu negócio",
@@ -1102,12 +1110,12 @@ window.PMR_I18N = {
 
     process_title: "Como trabalhamos",
     process_sub: "Entregas ágeis e sem atrito.",
-    p1_b: "1. Diagnóstico e desenho:",
-    p1: "levantamento rápido do seu fluxo atual para encontrar os gargalos antes de escrever uma única linha de código.",
-    p2_b: "2. Desenvolvimento iterativo:",
-    p2: "construção ágil com avanços visíveis desde a primeira semana, testes em ambiente real e comunicação fluida (ES / EN C2 / IT / PT).",
-    p3_b: "3. Entrega chave na mão:",
-    p3: "entrada em produção, documentação clara e treinamento para que sua equipe use a ferramenta desde o primeiro dia.",
+    p1_b: "Diagnóstico e desenho",
+    p1: "Levantamento rápido do seu fluxo atual para encontrar os gargalos antes de escrever uma única linha de código.",
+    p2_b: "Desenvolvimento iterativo",
+    p2: "Construção ágil com avanços visíveis desde a primeira semana, testes em ambiente real e comunicação fluida (ES / EN C2 / IT / PT).",
+    p3_b: "Entrega chave na mão",
+    p3: "Entrada em produção, documentação clara e treinamento para que sua equipe use a ferramenta desde o primeiro dia.",
 
     faq_title: "FAQ",
     faq_sub: "Respostas rápidas. Conte seu contexto e eu proponho um plano mínimo.",
