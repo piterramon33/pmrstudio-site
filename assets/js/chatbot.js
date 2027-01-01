@@ -217,10 +217,20 @@
     if(fromDict) return fromDict;
 
     const href = readPortfolioPdfHref() || "/docs/portfolio/pmrstudio_portfolio_2026.pdf";
-    if(lang === "es") return `Portfolio 2026 (PDF): ${href}  · Ver: #portfolio`;
-    if(lang === "pt") return `Portfólio 2026 (PDF): ${href}  · Veja: #portfolio`;
-    if(lang === "it") return `Portfolio 2026 (PDF): ${href}  · Vedi: #portfolio`;
-    return `Portfolio 2026 (PDF): ${href}  · See: #portfolio`;
+    if(lang === "es") return `Casos reales con resultados medidos: #portfolio · Demos y repos abiertos: #lab · Portfolio 2026: ${href}`;
+    if(lang === "pt") return `Casos reais com resultados medidos: #portfolio · Demos e repositórios abertos: #lab · Portfólio 2026: ${href}`;
+    if(lang === "it") return `Casi reali con risultati misurati: #portfolio · Demo e repository aperti: #lab · Portfolio 2026: ${href}`;
+    return `Real cases with measured results: #portfolio · Demos and open repos: #lab · Portfolio 2026: ${href}`;
+  }
+
+  function answerAbout(lang){
+    const fromDict = t("chat_about_answer", lang);
+    if(fromDict) return fromDict;
+
+    if(lang === "es") return "PMR Studio es Pedro M. Ramón: Full Stack & AI Automation, desde Mendoza, Argentina, para clientes de cualquier país. Español nativo, inglés C2, italiano C1 y portugués B1. Ver: #about";
+    if(lang === "pt") return "A PMR Studio é Pedro M. Ramón: Full Stack & AI Automation, de Mendoza, Argentina, para clientes de qualquer país. Espanhol nativo, inglês C2, italiano C1 e português B1. Veja: #about";
+    if(lang === "it") return "PMR Studio è Pedro M. Ramón: Full Stack & AI Automation, da Mendoza, Argentina, per clienti di qualsiasi paese. Spagnolo madrelingua, inglese C2, italiano C1 e portoghese B1. Vedi: #about";
+    return "PMR Studio is Pedro M. Ramón: Full Stack & AI Automation, based in Mendoza, Argentina, working with clients worldwide. Native Spanish, English C2, Italian C1 and Portuguese B1. See: #about";
   }
 
   function answerContact(lang){
@@ -285,7 +295,7 @@
     },
     {
       id: "portfolio",
-      triggers: ["portfolio","deck","pdf","work samples","examples","ejemplos","muestras","campioni","esempi","portfolio","exemplos","casos"],
+      triggers: ["portfolio","deck","pdf","work samples","examples","ejemplos","muestras","campioni","esempi","exemplos","casos","cases","case studies","projects","proyectos","casi","progetti","projetos","lab","demo","demos","github","repos"],
       answer: answerPortfolio
     },
     {
@@ -297,6 +307,11 @@
       id: "process",
       triggers: ["process","how you work","workflow","steps","next steps","proceso","como trabajan","cómo trabajas","cómo trabajamos","processo","come lavori","come lavoriamo","como trabalha","como trabalham","como trabalhamos"],
       answer: answerProcess
+    },
+    {
+      id: "about",
+      triggers: ["who are you","who is behind","about you","about pmr","where are you","where are you based","location","quien sos","quien eres","quien esta detras","sobre vos","sobre pmr","donde estas","de donde sos","ubicacion","chi sei","chi c e dietro","dove sei","quem e voce","quem esta por tras","onde voce fica","pedro","mendoza","argentina"],
+      answer: answerAbout
     },
     {
       id: "faq",
@@ -380,13 +395,15 @@
   }
 
   function linkifyAnchors(text){
+    // Order matters: web links first, then e-mail, PDF paths and section anchors.
     return (text || "")
-      .replaceAll("#services", `<a href="#services" class="underline">#services</a>`)
-      .replaceAll("#tiers", `<a href="#tiers" class="underline">#tiers</a>`)
-      .replaceAll("#portfolio", `<a href="#portfolio" class="underline">#portfolio</a>`)
-      .replaceAll("#contact", `<a href="#contact" class="underline">#contact</a>`)
-      .replaceAll("#process", `<a href="#process" class="underline">#process</a>`)
-      .replaceAll("#faq", `<a href="#faq" class="underline">#faq</a>`);
+      .replace(/https?:\/\/[^\s<]*[^\s<.,;:)]/g, (u) =>
+        `<a href="${u}" target="_blank" rel="noopener" class="underline">${u.replace(/^https?:\/\//, "")}</a>`)
+      .replace(/[\w.+-]+@[\w-]+(?:\.[\w-]+)+/g, (m) => `<a href="mailto:${m}" class="underline">${m}</a>`)
+      .replace(/(^|\s)(\/?docs\/[^\s<]+\.pdf)/g, (_, s, p) =>
+        `${s}<a href="${p}" target="_blank" rel="noopener" class="underline">PDF</a>`)
+      .replace(/(^|[\s(])#(services|tiers|portfolio|contact|process|faq|ai|lab|about|sectors)\b/g, (_, s, id) =>
+        `${s}<a href="#${id}" class="underline">#${id}</a>`);
   }
 
   // -------------------------
