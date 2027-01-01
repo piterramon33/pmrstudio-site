@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tu negocio en Google, con web propia · PMR Studio</title>
+<meta name="description" content="Página web para comercios, consultorios y oficios: precio fijo, con dominio, hosting y cambios incluidos en un abono mensual.">
+<meta name="theme-color" content="#0c1d13">
+<style>
+:root{
+  --ink:#0c1d13; --ink2:#143021; --lime:#c9f24d; --coral:#ff6b4a; --gold:#f5b942;
+  --cream:#f6f1e4; --paper:#fffdf8; --text:#1b2a1f; --muted:rgba(27,42,31,.72);
+  --line:rgba(27,42,31,.14); --accent:#2e7d32; --accent2:#1f5c24;
+  --serif:Georgia,"Iowan Old Style","Palatino Linotype","Times New Roman",serif;
+  --sans:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--text);font-family:var(--sans);font-size:17px;line-height:1.55}
+h1,h2,h3{font-family:var(--serif);line-height:1.12;margin:0;text-wrap:balance}
+p{margin:0}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 22px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid transparent;font-size:16px;min-height:48px}
+.btn-lime{background:var(--lime);color:var(--ink)}
+.btn-ink{background:var(--ink);color:var(--paper)}
+.btn-line{border-color:currentColor}
+.btn:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+
+/* Encabezado y portada */
+.top{background:var(--ink);color:var(--paper)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 0}
+.marca{font-family:var(--serif);font-weight:700;font-size:22px;text-decoration:none}
+.marca span{color:var(--lime)}
+.bar a.link{font-size:15px;text-underline-offset:4px}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center;padding:48px 0 72px}
+.etiqueta{display:inline-block;font-family:var(--serif);font-style:italic;color:var(--lime);margin-bottom:14px}
+.hero h1{font-size:clamp(36px,5.4vw,62px);letter-spacing:-.02em}
+.hero h1 em{font-style:italic;color:var(--lime)}
+.hero p.bajada{margin:20px 0 28px;font-size:19px;color:rgba(255,253,248,.82);max-width:34em}
+.acciones{display:flex;flex-wrap:wrap;gap:12px}
+.hero small{display:block;margin-top:16px;color:rgba(255,253,248,.62);font-size:14px}
+
+/* Maqueta de resultado de búsqueda */
+.maqueta{background:var(--paper);color:var(--text);border-radius:18px;padding:22px;transform:rotate(1.6deg);box-shadow:0 24px 60px rgba(0,0,0,.35)}
+.buscador{display:flex;align-items:center;gap:10px;border:1px solid var(--line);border-radius:999px;padding:10px 16px;font-size:15px;color:var(--muted);margin-bottom:18px}
+.buscador i{width:14px;height:14px;border:2px solid var(--muted);border-radius:50%;display:block;position:relative;flex:none}
+.buscador i::after{content:"";position:absolute;width:6px;height:2px;background:var(--muted);right:-6px;bottom:-3px;transform:rotate(45deg)}
+.resultado{border-left:4px solid var(--lime);padding:4px 0 4px 14px;margin-bottom:14px}
+.resultado b{display:block;font-family:var(--serif);font-size:19px;color:var(--accent2)}
+.resultado span{font-size:13px;color:var(--muted)}
+.resultado p{font-size:14px;margin-top:4px}
+.resultado.gris{border-color:var(--line);opacity:.55}
+.fichas{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.fichas span{font-size:13px;font-weight:700;background:var(--cream);border-radius:999px;padding:6px 12px}
+
+section{padding:72px 0}
+.titulo{max-width:26em;margin-bottom:36px}
+.titulo h2{font-size:clamp(28px,3.6vw,40px)}
+.titulo p{margin-top:12px;color:var(--muted)}
+
+/* Qué incluye */
+.incluye{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.incluye div{background:var(--paper);padding:26px}
+.incluye h3{font-size:20px;margin-bottom:8px}
+.incluye p{font-size:15.5px;color:var(--muted)}
+
+/* Precios */
+.precios{background:var(--ink);color:var(--paper)}
+.precios .titulo p{color:rgba(255,253,248,.72)}
+.planes{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.plan{background:var(--ink2);border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:30px;display:flex;flex-direction:column}
+.plan.destacado{background:var(--paper);color:var(--text);border-color:var(--paper)}
+.plan h3{font-size:24px}
+.plan .para{font-size:15px;margin-top:6px;opacity:.75}
+.monto{font-family:var(--serif);font-size:46px;font-weight:700;line-height:1;margin:22px 0 4px;font-variant-numeric:tabular-nums}
+.monto small{font-family:var(--sans);font-size:14px;font-weight:700;letter-spacing:.04em;opacity:.7;margin-right:4px}
+.abono{font-size:15px;opacity:.8}
+.abono b{font-variant-numeric:tabular-nums}
+.plan ul{list-style:none;padding:0;margin:22px 0 26px;display:grid;gap:10px;font-size:15.5px}
+.plan li{padding-left:26px;position:relative}
+.plan li::before{content:"";position:absolute;left:2px;top:.45em;width:12px;height:6px;border-left:2.5px solid var(--lime);border-bottom:2.5px solid var(--lime);transform:rotate(-45deg)}
+.plan.destacado li::before{border-color:var(--accent)}
+.plan .btn{margin-top:auto}
+.nota{margin-top:22px;font-size:14.5px;color:rgba(255,253,248,.66);max-width:46em}
+
+/* Pasos */
+.pasos{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;counter-reset:paso}
+.pasos div{counter-increment:paso;border-top:3px solid var(--ink);padding-top:16px}
+.pasos div::before{content:"0" counter(paso);font-family:var(--serif);font-size:40px;font-weight:700;color:var(--accent);display:block;line-height:1;margin-bottom:10px}
+.pasos h3{font-size:19px;margin-bottom:6px}
+.pasos p{font-size:15.5px;color:var(--muted)}
+
+/* Muestra */
+.muestra{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center;background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:34px}
+.muestra h2{font-size:clamp(24px,3vw,32px)}
+.muestra p{color:var(--muted);margin:12px 0 22px}
+.ventana{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--cream)}
+.ventana .barra{display:flex;gap:6px;padding:10px 12px;border-bottom:1px solid var(--line);background:var(--paper)}
+.ventana .barra i{width:10px;height:10px;border-radius:50%;background:var(--line)}
+.ventana .cuerpo{padding:28px 22px}
+.ventana .cuerpo b{font-family:var(--serif);font-size:22px;display:block;line-height:1.2}
+.ventana .cuerpo span{display:block;font-size:14px;color:var(--muted);margin-top:8px}
+
+/* Preguntas */
+details{border-top:1px solid var(--line);padding:18px 0}
+details:last-of-type{border-bottom:1px solid var(--line)}
+summary{font-family:var(--serif);font-size:19px;font-weight:700;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-family:var(--sans);font-weight:400;color:var(--accent)}
+details[open] summary::after{content:"–"}
+details p{margin-top:10px;color:var(--muted);max-width:44em}
+
+/* Cierre */
+.cierre{background:var(--lime);color:var(--ink);text-align:center}
+.cierre h2{font-size:clamp(28px,4vw,44px);max-width:18em;margin:0 auto 14px}
+.cierre p{max-width:34em;margin:0 auto 26px}
+footer{background:var(--ink);color:rgba(255,253,248,.7);font-size:14px;padding:26px 0}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+
+@media (max-width:860px){
+  .hero{grid-template-columns:1fr;padding:28px 0 56px;gap:36px}
+  .maqueta{transform:none}
+  .incluye,.planes,.muestra{grid-template-columns:1fr}
+  .pasos{grid-template-columns:1fr 1fr}
+  section{padding:56px 0}
+  .muestra{padding:24px}
+}
+@media (max-width:480px){
+  .pasos{grid-template-columns:1fr}
+  .bar a.link{display:none}
+  .acciones .btn{width:100%}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <div class="bar">
+      <a class="marca" href="https://pmr-studio.com">PMR<span>·</span>Studio</a>
+      <a class="link" href="#precios">Ver precios</a>
+    </div>
+    <div class="hero">
+      <div>
+        <span class="etiqueta">Webs para comercios, consultorios y oficios</span>
+        <h1>Que te encuentren en Google, <em>no solo en Instagram</em>.</h1>
+        <p class="bajada">Te armo la página de tu negocio con precio fijo: horarios, servicios, cómo llegar y un botón de WhatsApp que funciona. Vos no tocás nada técnico.</p>
+        <div class="acciones">
+          <a class="btn btn-lime" href="#precios">Ver precios</a>
+          <a class="btn btn-line" data-wa="Hola, vi la página de webs para negocios y quiero hacer una consulta." href="#">Consultar por WhatsApp</a>
+        </div>
+        <small>Precio cerrado antes de empezar. Sin permanencia.</small>
+      </div>
+      <div class="maqueta" aria-hidden="true">
+        <div class="buscador"><i></i> kinesiólogo cerca de mí</div>
+        <div class="resultado">
+          <span>tunegocio.com.ar</span>
+          <b>Tu negocio · Turnos de lunes a sábado</b>
+          <p>Dirección, horarios, servicios y turnos por WhatsApp.</p>
+          <div class="fichas"><span>Cómo llegar</span><span>Llamar</span><span>WhatsApp</span></div>
+        </div>
+        <div class="resultado gris"><span>otro-resultado.com</span><b>Otro negocio de la zona</b></div>
+        <div class="resultado gris"><span>otro-resultado.com</span><b>Otro negocio de la zona</b></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+<section>
+  <div class="wrap">
+    <div class="titulo">
+      <h2>Qué recibís</h2>
+      <p>Una página propia, a tu nombre, que podés poner en la tarjeta, en el local y en el perfil de Instagram.</p>
+    </div>
+    <div class="incluye">
+      <div><h3>Diseño a tu medida</h3><p>Con tus colores, tus fotos y tu forma de hablar. Se ve bien en el celular, que es desde donde te van a buscar.</p></div>
+      <div><h3>Textos escritos</h3><p>Me contás qué hacés y yo redacto la página. No tenés que sentarte a escribir.</p></div>
+      <div><h3>Dominio y hosting</h3><p>Tu dirección propia y el alojamiento quedan a cargo mío mientras tengas el abono.</p></div>
+      <div><h3>Botón de WhatsApp</h3><p>Con el mensaje ya escrito, para que el cliente te hable con un toque.</p></div>
+      <div><h3>Preparada para Google</h3><p>Títulos, descripciones, mapa y datos del negocio cargados para que los buscadores entiendan qué hacés y dónde estás.</p></div>
+      <div><h3>Cambios incluidos</h3><p>Cambió un horario o un precio: me escribís y lo actualizo. Está dentro del abono.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="precios" id="precios">
+  <div class="wrap">
+    <div class="titulo">
+      <h2>Precio fijo, sin sorpresas</h2>
+      <p>Un pago para armarla y un abono mensual que cubre dominio, hosting y cambios.</p>
+    </div>
+    <div class="planes">
+      <div class="plan destacado">
+        <h3>Web Esencial</h3>
+        <p class="para">Para el negocio que hoy no tiene página.</p>
+        <div class="monto"><small>ARS</small><span data-precio="esencial.alta">180.000</span></div>
+        <p class="abono">pago único, más <b data-precio="esencial.abono">$25.000</b> por mes</p>
+        <ul>
+          <li>Una página con todas las secciones: servicios, horarios, ubicación y contacto</li>
+          <li>Textos redactados y fotos acomodadas</li>
+          <li>Dominio, hosting y certificado de seguridad</li>
+          <li>Botón de WhatsApp y mapa</li>
+          <li>Hasta 2 cambios por mes</li>
+        </ul>
+        <a class="btn btn-ink" data-plan="esencial" href="#">Quiero la Web Esencial</a>
+      </div>
+      <div class="plan">
+        <h3>Web Completa</h3>
+        <p class="para">Para el que necesita mostrar más: catálogo, equipo o varias sedes.</p>
+        <div class="monto"><small>ARS</small><span data-precio="completa.alta">320.000</span></div>
+        <p class="abono">pago único, más <b data-precio="completa.abono">$40.000</b> por mes</p>
+        <ul>
+          <li>Hasta 5 páginas</li>
+          <li>Catálogo de productos o servicios con precios</li>
+          <li>Formulario de consultas que llega a tu mail</li>
+          <li>Correo con tu dominio</li>
+          <li>Hasta 5 cambios por mes</li>
+        </ul>
+        <a class="btn btn-lime" data-plan="completa" href="#">Quiero la Web Completa</a>
+      </div>
+    </div>
+    <p class="nota">Los precios son finales. El abono se puede dar de baja cuando quieras; si lo hacés, te entrego los archivos de tu página.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="titulo"><h2>Cómo es el trabajo</h2></div>
+    <div class="pasos">
+      <div><h3>Me contás</h3><p>Por WhatsApp: qué hacés, horarios, dirección y las fotos que tengas.</p></div>
+      <div><h3>Te muestro</h3><p>Armo una primera versión y te paso el enlace para que la veas en tu celular.</p></div>
+      <div><h3>Ajustamos</h3><p>Me marcás lo que quieras cambiar y lo corrijo.</p></div>
+      <div><h3>Sale publicada</h3><p>Queda en tu dominio y te aviso cuando ya se puede compartir.</p></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="muestra">
+      <div>
+        <h2>Mirá una de muestra</h2>
+        <p>Es una panadería inventada, armada para que veas cómo queda una Web Esencial terminada. Abrila desde el celular.</p>
+        <a class="btn btn-ink" id="demo" href="#" target="_blank" rel="noopener">Abrir la demo</a>
+      </div>
+      <div class="ventana" aria-hidden="true">
+        <div class="barra"><i></i><i></i><i></i></div>
+        <div class="cuerpo"><b>Pan de masa madre, horneado cada madrugada</b><span>Panadería Don Anselmo · sitio de demostración</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="titulo"><h2>Preguntas frecuentes</h2></div>
+    <details><summary>¿Qué pasa si dejo de pagar el abono?</summary><p>La página deja de estar publicada. Te entrego los archivos para que la subas donde quieras; el dominio se puede transferir a tu nombre pagando su renovación.</p></details>
+    <details><summary>¿Tengo que tener fotos profesionales?</summary><p>No. Con fotos del celular bien iluminadas alcanza. Si no tenés, la armo con lo que haya y las cambiamos después.</p></details>
+    <details><summary>¿Puedo cobrar o tomar turnos desde la página?</summary><p>La web deriva a tu WhatsApp. Si querés turnos automáticos o cobros en línea, se puede sumar aparte y te paso el precio antes.</p></details>
+    <details><summary>¿Cómo se paga?</summary><p>Por Mercado Pago o transferencia. El pago único se hace para empezar y el abono corre desde que la página está publicada.</p></details>
+    <details><summary>¿Ya tengo dominio, sirve?</summary><p>Sí, se usa el tuyo y te explico el cambio que hay que hacer, o lo hago yo si me das acceso.</p></details>
+  </div>
+</section>
+
+<section class="cierre">
+  <div class="wrap">
+    <h2>Contame de tu negocio y te digo cómo quedaría</h2>
+    <p>Sin compromiso. Te respondo yo, Pedro, no un bot.</p>
+    <a class="btn btn-ink" data-wa="Hola Pedro, quiero una web para mi negocio. Te cuento:" href="#">Escribir por WhatsApp</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>PMR Studio · Mendoza, Argentina</span>
+    <span><a href="https://pmr-studio.com">pmr-studio.com</a></span>
+  </div>
+</footer>
+
+<script src="oferta.js" defer></script>
+</body>
+</html>

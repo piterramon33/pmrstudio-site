@@ -50,9 +50,23 @@
     };
 
     const getLang = () => {
+      // 1) explicit ?lang=xx in the URL (shared links)
+      try {
+        const q = (new URLSearchParams(window.location.search).get("lang") || "").toLowerCase();
+        if (LANGS.includes(q)) return q;
+      } catch (_) {}
+      // 2) the visitor's earlier choice
       try {
         const stored = (localStorage.getItem(LANG_KEY) || "").toLowerCase();
         if (LANGS.includes(stored)) return stored;
+      } catch (_) {}
+      // 3) first visit: the browser's preferred languages
+      try {
+        const prefs = (navigator.languages && navigator.languages.length) ? navigator.languages : [navigator.language];
+        for (const p of prefs) {
+          const two = String(p || "").toLowerCase().slice(0, 2);
+          if (LANGS.includes(two)) return two;
+        }
       } catch (_) {}
       return normalizeLang(document.documentElement.lang || "en");
     };

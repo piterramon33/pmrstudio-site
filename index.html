@@ -51,7 +51,64 @@
   }
   </script>
 
-  <link rel="stylesheet" href="assets/style.css?v=20261207" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What exactly do you build?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "AI bots for WhatsApp and Telegram, automations between your tools, rescued spreadsheets, custom ERPs and web platforms. The common goal: fewer manual hours and reliable data."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which AI do the bots use?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "OpenAI API, Gemini or Claude, depending on the case and budget. They are connected with Python, Make, n8n and webhooks to your CRM or Google Sheets."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I have to change the tools I already use?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Not necessarily. The bot or automation plugs into what you already have. If the toolset itself is the problem, I propose a migration path with clear tradeoffs."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do we start?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "With a short diagnosis of your current flow. Then I build in iterations with visible progress from the first week, and deliver turnkey with documentation and training."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How does pricing work?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Packages start at USD 75 (Quick Fix); AI bots from USD 249 and custom systems from USD 499. Maintenance is USD 80/month. By the hour: USD 25 for one-time work and USD 20 for recurring support."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Languages and payments?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "I work in Spanish, English, Italian and Portuguese. Payments by PayPal, Skrill or crypto (USDT/USDC/DAI)."
+      }
+    }
+  ]
+}
+  </script>
+
+  <link rel="stylesheet" href="assets/style.css?v=20261231" />
 </head>
 
 <body class="home">
@@ -415,6 +472,9 @@
           <h4 data-i18n="c2_t">Spreadsheet Rescue</h4>
           <p class="small" data-i18n="c2_d">Turnkey admin panels for restaurants, shops and health centers: stock, pre-sales, shifts and daily profitability in one place.</p>
           <span class="impact" data-i18n="c2_i">+12 h/week saved · 0% entry errors</span>
+          <div class="case-actions">
+            <a class="btn" href="https://caja.pedromramon.com" target="_blank" rel="noopener" data-i18n="c2_l">Try the cash panel for free (in Spanish)</a>
+          </div>
         </article>
 
         <article class="card lift reveal thumb" data-cat="sys auto">
@@ -475,6 +535,7 @@
           <h4 data-i18n="c8_t">E-commerce & B2B web</h4>
           <p class="small" data-i18n="c8_d">Full build of produccionsrl.com: mobile-friendly commercial catalog, load-speed optimization and a structure designed for B2B/B2C conversion.</p>
           <span class="impact" data-i18n="c8_i">100% self-managed by the client's team</span>
+          <p class="small"><a class="lab-link" href="https://produccionsrl.com" target="_blank" rel="noopener">produccionsrl.com →</a></p>
         </article>
 
         <article class="card lift reveal thumb" data-cat="auto">
@@ -493,6 +554,167 @@
           <span class="impact" data-i18n="c11_i">One consistent brand voice in three languages</span>
         </article>
       </div>
+    </section>
+
+    <!-- LAB: repos públicos de GitHub (proyectos propios, datos de ejemplo). Se genera con lab_data.py -->
+    <section id="lab" class="container section">
+      <h2 data-i18n="lab_h">Lab</h2>
+      <p class="sub" data-i18n="lab_sub">Open source on my GitHub: my own AI, agent, bot and cloud projects. They run on sample or fictional data; they are not client work.</p>
+      <div class="lab-grid">
+        <article class="card lift reveal lab-card">
+          <div class="lab-media"><img src="assets/lab/lab-18.svg" alt="" width="600" height="240" loading="lazy"></div>
+          <span class="case-tech">JavaScript · Excel · Google Sheets</span>
+          <h4>Panel de Caja</h4>
+          <p class="small" data-i18n="lab18_d">Drop in a messy cash spreadsheet and see what came in, what went out and what is left. It asks when a row is unclear, and your data never leaves your device. The app is in Spanish.</p>
+          <a class="lab-link" href="https://caja.pedromramon.com/#ejemplo" target="_blank" rel="noopener"><span data-i18n="lab_demo">Try the demo</span> →</a>
+          <a class="lab-link" style="margin-top:0;padding-top:0" href="https://github.com/piterramon33/panel-de-caja" target="_blank" rel="noopener"><span data-i18n="lab_gh">View on GitHub</span> →</a>
+        </article>
+        <article class="card lift reveal lab-card">
+          <div class="lab-media"><img src="assets/lab/lab-01.svg" alt="" width="600" height="240" loading="lazy"></div>
+          <span class="case-tech">Python · FastAPI · Redis</span>
+          <h4>Production RAG API</h4>
+          <p class="small" data-i18n="lab1_d">A RAG API built to be operated: streamed answers with citations, Redis caching, tracing, rate limits and a quality, latency and cost dashboard.</p>
+          <a class="lab-link" href="https://github.com/piterramon33/production-rag-api" target="_blank" rel="noopener"><span data-i18n="lab_gh">View on GitHub</span> →</a>
+        </article>
+        <article class="card lift reveal lab-card">
+          <div class="lab-media"><img src="assets/lab/lab-02.svg" alt="" width="600" height="240" loading="lazy"></div>
+          <span class="case-tech">Python · RAG · SQL</span>
+          <h4>Agentic RAG Research Assistant</h4>
+          <p class="small" data-i18n="lab2_d">An agent splits the question into sub-questions, picks the source (documents, SQL or web), grades the evidence and answers with citations, under step and cost limits.</p>
+          <a class="lab-link" href="https://github.com/piterramon33/agentic-rag-research-assistant" target="_blank" rel="noopener"><span data-i18n="lab_gh">View on GitHub</span> →</a>
+        </article>
+        <article class="card lift reveal lab-card">
+          <div class="lab-media"><img src="assets/lab/lab-03.svg" alt="" width="600" height="240" loading="lazy"></div>
+          <span class="case-tech">Python · FastAPI · Qdrant</span>
+          <h4>Enterprise Knowledge Base</h4>
+          <p class="small" data-i18n="lab3_d">A knowledge base where each person only gets answers from documents they may read: permissions at retrieval, tenant isolation and an audit log.</p>
+          <a class="lab-link" href="https://github.com/piterramon33/enterprise-knowledge-base" target="_blank" rel="noopener"><span data-i18n="lab_gh">View on GitHub</span> →</a>
+        </article>
+        <article class="card lift reveal lab-card">
+          <div class="lab-media"><img src="assets/lab/lab-04.svg" alt="" width="600" height="240" loading="lazy"></div>
+          <span class="case-tech">LangGraph · Claude · Celery</span>
+          <h4>Agent Orchestrator</h4>
+          <p class="small" data-i18n="lab4_d">A plan → act → reflect agent on LangGraph and Claude, with typed tools, human approval and a step log you can replay.</p>
+          <a class="lab-link" href="https://github.com/piterramon33/agent-orchestrator" target="_blank" rel="noopener"><span data-i18n="lab_gh">View on GitHub</span> →</a>
+        </article>
+        <article class="card lift reveal lab-card">
+          <div class="lab-media"><img src="assets/lab/lab-05.svg" alt="" width="600" height="240" loading="lazy"></div>
+          <span class="case-tech">Claude · PostgreSQL · sqlglot</span>
+          <h4>Text-to-SQL Guardrails</h4>
+          <p class="small" data-i18n="lab5_d">Plain-language questions to read-only SQL: sqlglot validation, a dry run on a sandbox copy and a pause when the model is not sure.</p>
+          <a class="lab-link" href="https://github.com/piterramon33/text-to-sql-guardrails" target="_blank" rel="noopener"><span data-i18n="lab_gh">View on GitHub</span> →</a>
+        </article>
+        <article class="card lift reveal lab-card">
+          <div class="lab-media"><img src="assets/lab/lab-06.svg" alt="" width="600" height="240" loading="lazy"></div>
+          <span class="case-tech">MCP · Python · SQLite</span>
+          <h4>Distribuidora MCP</h4>
+          <p class="small" data-i18n="lab6_d">An MCP server for a fictional food distributor: Claude queries stock, orders and sales, and adjusts stock only after a double confirmation.</p>
+          <a class="lab-link" href="https://github.com/piterramon33/distribuidora-mcp" target="_blank" rel="noopener"><span data-i18n="lab_gh">View on GitHub</span> →</a>
+        </article>
+        <article class="card lift reveal lab-card">
+          <div class="lab-media"><img src="assets/lab/lab-07.svg" alt="" width="600" height="240" loading="lazy"></div>
+          <span class="case-tech">FastAPI · LangChain · Chroma</span>
+          <h4>Support Chatbot Guardrails</h4>
+          <p class="small" data-i18n="lab7_d">A support chatbot that answers from help-center articles and cites them, refuses unsafe requests and hands over to a person with a summary. The sample company is fictional.</p>
+          <a class="lab-link" href="https://github.com/piterramon33/support-chatbot-guardrails" target="_blank" rel="noopener"><span data-i18n="lab_gh">View on GitHub</span> →</a>
+        </article>
+        <article class="card lift reveal lab-card">
+          <div class="lab-media"><img src="assets/lab/lab-17.svg" alt="" width="600" height="240" loading="lazy"></div>
+          <span class="case-tech">Azure AI Search · FastAPI · Bicep</span>
+          <h4>RAG Azure</h4>
+          <p class="small" data-i18n="lab17_d">Ask questions about your documents and get answers that cite their source: hybrid search on Azure AI Search, a FastAPI API, a web UI and Bicep deployment. All of it runs in local mode, without an Azure account.</p>
+          <a class="lab-link" href="https://github.com/piterramon33/rag-azure" target="_blank" rel="noopener"><span data-i18n="lab_gh">View on GitHub</span> →</a>
+        </article>
+        <article class="card lift reveal lab-card">
+          <div class="lab-media"><img src="assets/lab/lab-09.svg" alt="" width="600" height="240" loading="lazy"></div>
+          <span class="case-tech">PHP · MySQL · Claude</span>
+          <h4>PMR Diagnóstico IA</h4>
+          <p class="small" data-i18n="lab9_d">A web tool that builds a preliminary AI-adoption assessment for small businesses from 8 questions, generates a PDF and stores the contact with consent.</p>
+          <a class="lab-link" href="https://github.com/piterramon33/pmr-diagnostico-ia" target="_blank" rel="noopener"><span data-i18n="lab_gh">View on GitHub</span> →</a>
+        </article>
+        <article class="card lift reveal lab-card">
+          <div class="lab-media"><img src="assets/lab/lab-10.svg" alt="" width="600" height="240" loading="lazy"></div>
+          <span class="case-tech">Python · Azure AI · Excel</span>
+          <h4>Remitos a Excel</h4>
+          <p class="small" data-i18n="lab10_d">Supplier invoices and delivery notes as PDFs or photos come out as one tidy Excel workbook, using Azure AI Document Intelligence and a mock mode that runs without an Azure account.</p>
+          <a class="lab-link" href="https://github.com/piterramon33/remitos-a-excel" target="_blank" rel="noopener"><span data-i18n="lab_gh">View on GitHub</span> →</a>
+        </article>
+        <article class="card lift reveal lab-card">
+          <div class="lab-media"><img src="assets/lab/lab-11.svg" alt="" width="600" height="240" loading="lazy"></div>
+          <span class="case-tech">JavaScript · CPU · Kernel</span>
+          <h4>PampaOS</h4>
+          <p class="small" data-i18n="lab11_d">My own operating system on my own processor, emulated in the browser: CPU, assembler and kernel written from scratch, with no third-party libraries.</p>
+          <a class="lab-link" href="https://github.com/piterramon33/pampaos" target="_blank" rel="noopener"><span data-i18n="lab_gh">View on GitHub</span> →</a>
+        </article>
+        <article class="card lift reveal lab-card">
+          <div class="lab-media"><img src="assets/lab/lab-12.svg" alt="" width="600" height="240" loading="lazy"></div>
+          <span class="case-tech">Azure Functions · Python · Telegram</span>
+          <h4>Azure Cost Guard</h4>
+          <p class="small" data-i18n="lab12_d">An Azure Function that checks spend every day, reports on Telegram and, if the budget is exceeded, stops the resources in the groups you tagged.</p>
+          <a class="lab-link" href="https://github.com/piterramon33/azure-cost-guard" target="_blank" rel="noopener"><span data-i18n="lab_gh">View on GitHub</span> →</a>
+        </article>
+        <article class="card lift reveal lab-card">
+          <div class="lab-media"><img src="assets/lab/lab-13.svg" alt="" width="600" height="240" loading="lazy"></div>
+          <span class="case-tech">Python · DuckDB · Next.js</span>
+          <h4>AI Data Analyst Agent</h4>
+          <p class="small" data-i18n="lab13_d">Plain-language questions about a CSV, an Excel file or a database: it answers with the SQL, the Python code, the table and a chart, using read-only queries.</p>
+          <a class="lab-link" href="https://github.com/piterramon33/ai-data-analyst-agent" target="_blank" rel="noopener"><span data-i18n="lab_gh">View on GitHub</span> →</a>
+        </article>
+        <article class="card lift reveal lab-card">
+          <div class="lab-media"><img src="assets/lab/lab-14.svg" alt="" width="600" height="240" loading="lazy"></div>
+          <span class="case-tech">FastAPI · RAG · Next.js</span>
+          <h4>Agentic RAG Knowledge Assistant</h4>
+          <p class="small" data-i18n="lab14_d">An assistant that answers from your documents, checks each statement against its source, cites the page and says so when the answer is not there.</p>
+          <a class="lab-link" href="https://github.com/piterramon33/agentic-rag-assistant" target="_blank" rel="noopener"><span data-i18n="lab_gh">View on GitHub</span> →</a>
+        </article>
+        <article class="card lift reveal lab-card">
+          <div class="lab-media"><img src="assets/lab/lab-15.svg" alt="" width="600" height="240" loading="lazy"></div>
+          <span class="case-tech">FastAPI · Next.js · PostgreSQL</span>
+          <h4>GenAI SaaS Starter</h4>
+          <p class="small" data-i18n="lab15_d">A complete base for an AI SaaS product: sign-up, dashboard, API keys, usage limits and streamed answers. The sample app reviews code.</p>
+          <a class="lab-link" href="https://github.com/piterramon33/genai-saas-starter" target="_blank" rel="noopener"><span data-i18n="lab_gh">View on GitHub</span> →</a>
+        </article>
+        <article class="card lift reveal lab-card">
+          <div class="lab-media"><img src="assets/lab/lab-16.svg" alt="" width="600" height="240" loading="lazy"></div>
+          <span class="case-tech">QLoRA · PyTorch · Colab</span>
+          <h4>LLM Fine-Tuning Kit</h4>
+          <p class="small" data-i18n="lab16_d">A kit to train a small open model as a store support agent: it prepares the data, trains, compares with the base model and serves it, with a Colab notebook.</p>
+          <a class="lab-link" href="https://github.com/piterramon33/llm-finetune-kit" target="_blank" rel="noopener"><span data-i18n="lab_gh">View on GitHub</span> →</a>
+        </article>
+      </div>
+      <div class="faq lab-more">
+        <details>
+          <summary><span><span data-i18n="lab_more">See all repositories</span> (+25)</span></summary>
+          <ul class="lab-list">
+            <li><a href="https://github.com/piterramon33/multimodal-rag" target="_blank" rel="noopener"><img src="assets/lab/s-01.svg" alt="" width="36" height="36" loading="lazy"><span>multimodal-rag</span><small>RAG</small></a></li>
+            <li><a href="https://github.com/piterramon33/medical-rag-assistant" target="_blank" rel="noopener"><img src="assets/lab/s-02.svg" alt="" width="36" height="36" loading="lazy"><span>medical-rag-assistant</span><small>RAG</small></a></li>
+            <li><a href="https://github.com/piterramon33/hybrid-search-rag" target="_blank" rel="noopener"><img src="assets/lab/s-03.svg" alt="" width="36" height="36" loading="lazy"><span>hybrid-search-rag</span><small>RAG</small></a></li>
+            <li><a href="https://github.com/piterramon33/hybrid-search-engine" target="_blank" rel="noopener"><img src="assets/lab/s-04.svg" alt="" width="36" height="36" loading="lazy"><span>hybrid-search-engine</span><small>Search</small></a></li>
+            <li><a href="https://github.com/piterramon33/bodega-chatbot-mendoza" target="_blank" rel="noopener"><img src="assets/lab/s-05.svg" alt="" width="36" height="36" loading="lazy"><span>bodega-chatbot-mendoza</span><small>Chatbot · RAG</small></a></li>
+            <li><a href="https://github.com/piterramon33/devrag" target="_blank" rel="noopener"><img src="assets/lab/s-06.svg" alt="" width="36" height="36" loading="lazy"><span>devrag</span><small>RAG</small></a></li>
+            <li><a href="https://github.com/piterramon33/rag-retrieval-lab" target="_blank" rel="noopener"><img src="assets/lab/s-07.svg" alt="" width="36" height="36" loading="lazy"><span>rag-retrieval-lab</span><small>RAG · Eval</small></a></li>
+            <li><a href="https://github.com/piterramon33/rag-evaluation-dashboard" target="_blank" rel="noopener"><img src="assets/lab/s-08.svg" alt="" width="36" height="36" loading="lazy"><span>rag-evaluation-dashboard</span><small>Eval</small></a></li>
+            <li><a href="https://github.com/piterramon33/eval-dataset-generator" target="_blank" rel="noopener"><img src="assets/lab/s-09.svg" alt="" width="36" height="36" loading="lazy"><span>eval-dataset-generator</span><small>Eval</small></a></li>
+            <li><a href="https://github.com/piterramon33/rag-over-your-docs" target="_blank" rel="noopener"><img src="assets/lab/s-10.svg" alt="" width="36" height="36" loading="lazy"><span>rag-over-your-docs</span><small>RAG</small></a></li>
+            <li><a href="https://github.com/piterramon33/codebase-qa-assistant" target="_blank" rel="noopener"><img src="assets/lab/s-11.svg" alt="" width="36" height="36" loading="lazy"><span>codebase-qa-assistant</span><small>RAG · Code</small></a></li>
+            <li><a href="https://github.com/piterramon33/chat-with-your-database" target="_blank" rel="noopener"><img src="assets/lab/s-12.svg" alt="" width="36" height="36" loading="lazy"><span>chat-with-your-database</span><small>Text-to-SQL</small></a></li>
+            <li><a href="https://github.com/piterramon33/invoice-extractor" target="_blank" rel="noopener"><img src="assets/lab/s-13.svg" alt="" width="36" height="36" loading="lazy"><span>invoice-extractor</span><small>Docs</small></a></li>
+            <li><a href="https://github.com/piterramon33/AI_due_diligence_copilot" target="_blank" rel="noopener"><img src="assets/lab/s-14.svg" alt="" width="36" height="36" loading="lazy"><span>AI_due_diligence_copilot</span><small>RAG</small></a></li>
+            <li><a href="https://github.com/piterramon33/long-horizon-agent" target="_blank" rel="noopener"><img src="assets/lab/s-15.svg" alt="" width="36" height="36" loading="lazy"><span>long-horizon-agent</span><small>Agents</small></a></li>
+            <li><a href="https://github.com/piterramon33/langgraph-multiagent-failures" target="_blank" rel="noopener"><img src="assets/lab/s-16.svg" alt="" width="36" height="36" loading="lazy"><span>langgraph-multiagent-failures</span><small>Agents</small></a></li>
+            <li><a href="https://github.com/piterramon33/llmops-semantic-cache" target="_blank" rel="noopener"><img src="assets/lab/s-17.svg" alt="" width="36" height="36" loading="lazy"><span>llmops-semantic-cache</span><small>LLMOps</small></a></li>
+            <li><a href="https://github.com/piterramon33/lora-finetuning-pipeline" target="_blank" rel="noopener"><img src="assets/lab/s-18.svg" alt="" width="36" height="36" loading="lazy"><span>lora-finetuning-pipeline</span><small>Fine-tuning</small></a></li>
+            <li><a href="https://github.com/piterramon33/serve-open-model" target="_blank" rel="noopener"><img src="assets/lab/s-19.svg" alt="" width="36" height="36" loading="lazy"><span>serve-open-model</span><small>LLMOps</small></a></li>
+            <li><a href="https://github.com/piterramon33/pcap-ai-analyzer" target="_blank" rel="noopener"><img src="assets/lab/s-20.svg" alt="" width="36" height="36" loading="lazy"><span>pcap-ai-analyzer</span><small>Network · AI</small></a></li>
+            <li><a href="https://github.com/piterramon33/turnos-bot" target="_blank" rel="noopener"><img src="assets/lab/s-21.svg" alt="" width="36" height="36" loading="lazy"><span>turnos-bot</span><small>Bot · PHP</small></a></li>
+            <li><a href="https://github.com/piterramon33/calculadoraspyme" target="_blank" rel="noopener"><img src="assets/lab/s-22.svg" alt="" width="36" height="36" loading="lazy"><span>calculadoraspyme</span><small>Web</small></a></li>
+            <li><a href="https://github.com/piterramon33/azure-lab" target="_blank" rel="noopener"><img src="assets/lab/s-23.svg" alt="" width="36" height="36" loading="lazy"><span>azure-lab</span><small>Terraform</small></a></li>
+            <li><a href="https://github.com/piterramon33/azure-deploy-pipeline" target="_blank" rel="noopener"><img src="assets/lab/s-24.svg" alt="" width="36" height="36" loading="lazy"><span>azure-deploy-pipeline</span><small>Bicep · CI/CD</small></a></li>
+            <li><a href="https://github.com/piterramon33/bakewithdot" target="_blank" rel="noopener"><img src="assets/lab/s-25.svg" alt="" width="36" height="36" loading="lazy"><span>bakewithdot</span><small>Web · PHP</small></a></li>
+          </ul>
+        </details>
+      </div>
+      <p class="lab-foot"><a class="btn primary" href="https://github.com/piterramon33" target="_blank" rel="noopener" data-i18n="lab_all">Full GitHub profile</a></p>
     </section>
 
     <!-- ABOUT -->
@@ -539,6 +761,7 @@
           <div class="price"><small>USD</small> 75</div>
           <p class="small" data-i18n="pk1_d">Repair of a spreadsheet, an integration or a one-off technical task.</p>
           <span class="pack-meta" data-i18n="pk1_m">Up to 3 hours of work</span>
+          <a class="btn pack-cta" href="https://wa.me/5492617624783" target="_blank" rel="noopener" data-wa-pack="PMR Quick Fix" data-i18n="pk_cta">Ask for this package</a>
         </article>
 
         <article class="card lift reveal pack">
@@ -546,6 +769,7 @@
           <div class="price"><small>USD</small> 149</div>
           <p class="small" data-i18n="pk2_d">Automation of a simple process, with testing and documentation.</p>
           <span class="pack-meta" data-i18n="pk2_m">Up to 6 hours of work</span>
+          <a class="btn pack-cta" href="https://wa.me/5492617624783" target="_blank" rel="noopener" data-wa-pack="PMR Automation Express" data-i18n="pk_cta">Ask for this package</a>
         </article>
 
         <article class="card lift reveal pack tier-highlight">
@@ -553,12 +777,14 @@
           <div class="price"><small>USD</small> 249+</div>
           <p class="small" data-i18n="pk3_d">Pilot assistant for frequent questions, catalog and handoff to sales.</p>
           <span class="pack-meta" data-i18n="pk3_m">Limited scope · Infrastructure billed separately</span>
+          <a class="btn pack-cta" href="https://wa.me/5492617624783" target="_blank" rel="noopener" data-wa-pack="PMR AI Bot Starter" data-i18n="pk_cta">Ask for this package</a>
         </article>
 
         <article class="card lift reveal pack">
           <h3>PMR Business Systems</h3>
           <div class="price"><small>USD</small> 499+</div>
           <p class="small" data-i18n="pk4_d">Custom systems, inventories, intranets and business platforms.</p>
+          <a class="btn pack-cta" href="https://wa.me/5492617624783" target="_blank" rel="noopener" data-wa-pack="PMR Business Systems" data-i18n="pk_cta">Ask for this package</a>
         </article>
 
         <article class="card lift reveal pack">
@@ -566,6 +792,7 @@
           <div class="price"><small>USD</small> 80<span data-i18n="per_month">/month</span></div>
           <p class="small" data-i18n="pk5_d">Ongoing maintenance and improvements.</p>
           <span class="pack-meta" data-i18n="pk5_m">4 hours per month included</span>
+          <a class="btn pack-cta" href="https://wa.me/5492617624783" target="_blank" rel="noopener" data-wa-pack="PMR Care" data-i18n="pk_cta">Ask for this package</a>
         </article>
       </div>
 
@@ -602,16 +829,16 @@
 
         <ol class="steps">
           <li class="reveal">
-            <strong data-i18n="p1_b">1. Diagnosis & design:</strong>
-            <span data-i18n="p1">a quick survey of your current flow to find the bottlenecks before writing a single line of code.</span>
+            <strong data-i18n="p1_b">Diagnosis & design</strong>
+            <span data-i18n="p1">A quick survey of your current flow to find the bottlenecks before writing a single line of code.</span>
           </li>
           <li class="reveal">
-            <strong data-i18n="p2_b">2. Iterative development:</strong>
-            <span data-i18n="p2">agile build with visible progress from the first week, tests in a real environment and fluid communication (ES / EN C2 / IT / PT).</span>
+            <strong data-i18n="p2_b">Iterative development</strong>
+            <span data-i18n="p2">Agile build with visible progress from the first week, tests in a real environment and fluid communication (ES / EN C2 / IT / PT).</span>
           </li>
           <li class="reveal">
-            <strong data-i18n="p3_b">3. Turnkey delivery:</strong>
-            <span data-i18n="p3">go-live, clear documentation and training so your team uses the tool from day one.</span>
+            <strong data-i18n="p3_b">Turnkey delivery</strong>
+            <span data-i18n="p3">Go-live, clear documentation and training so your team uses the tool from day one.</span>
           </li>
         </ol>
       </div>
@@ -786,9 +1013,9 @@
   </footer>
 
   <!-- Scripts -->
-  <script src="assets/js/i18n.js?v=20261208" defer></script>
-  <script src="assets/js/main.js?v=20261127" defer></script>
-  <script src="assets/js/fx.js?v=20261206" defer></script>
+  <script src="assets/js/i18n.js?v=20261231b" defer></script>
+  <script src="assets/js/main.js?v=20261231" defer></script>
+  <script src="assets/js/fx.js?v=20261231" defer></script>
   <script src="assets/js/chatbot.js?v=20261206" defer></script>
   <script src="assets/js/pdf-preview.js?v=2026-01-10" defer></script>
 </body>
