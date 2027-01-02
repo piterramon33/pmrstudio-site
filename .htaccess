@@ -2,7 +2,10 @@
 RewriteEngine On
 RewriteCond %{HTTPS} off [OR]
 RewriteCond %{HTTP_HOST} ^www\. [NC]
-RewriteRule ^ https://pmrstudio.site%{REQUEST_URI} [L,R=301]
+RewriteRule ^ https://pmr-studio.com%{REQUEST_URI} [L,R=301]
+
+# Página propia para direcciones que no existen
+ErrorDocument 404 /404.html
 
 # Encabezados de seguridad (los mismos que pmr-studio.com)
 <IfModule mod_headers.c>

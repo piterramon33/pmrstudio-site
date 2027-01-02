@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Page not found | PMR Studio</title>
+  <meta name="robots" content="noindex" />
+  <meta name="theme-color" content="#0c1d13" />
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/brand/favicon-32x32.png" />
+  <style>
+    *{ box-sizing:border-box; }
+    html,body{ height:100%; margin:0; }
+    body{
+      background:#0c1d13; color:#f6f1e4;
+      font-family:"Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;
+      display:flex; flex-direction:column;
+    }
+    .bar{ position:relative; height:6px; background:linear-gradient(90deg,#c9f24d,#ff6b4a,#f5b942); }
+    .bg{ position:fixed; inset:0; overflow:hidden; pointer-events:none; }
+    .glow{ position:absolute; border-radius:50%; filter:blur(90px); opacity:.55; }
+    .g1{ width:420px; height:420px; background:#345c26; top:-120px; right:-80px; }
+    .g2{ width:380px; height:380px; background:#6e3022; bottom:-140px; left:-100px; }
+    main{
+      position:relative; flex:1; display:flex; flex-direction:column; align-items:center; justify-content:center;
+      text-align:center; padding:40px 22px 56px; width:100%; max-width:720px; margin:0 auto;
+    }
+    .code{
+      font-family:Georgia,"Times New Roman",serif; font-weight:700; line-height:1;
+      font-size:clamp(96px,26vw,200px); margin:0;
+      background:linear-gradient(120deg,#c9f24d,#f5b942 55%,#ff6b4a);
+      -webkit-background-clip:text; background-clip:text; color:transparent;
+    }
+    h1{ font-family:Georgia,"Times New Roman",serif; font-size:clamp(26px,5vw,38px); margin:10px 0 12px; color:#fffdf8; }
+    p{ margin:0 0 28px; font-size:18px; line-height:1.55; color:rgba(246,241,228,.82); }
+    .actions{ display:flex; flex-wrap:wrap; gap:12px; justify-content:center; }
+    .btn{
+      display:inline-flex; align-items:center; justify-content:center; padding:13px 22px; border-radius:999px;
+      font-weight:700; font-size:16px; text-decoration:none; color:#f6f1e4;
+      border:1.5px solid rgba(246,241,228,.35); transition:transform .15s ease, background .15s ease, color .15s ease;
+    }
+    .btn:hover{ transform:translateY(-2px); background:rgba(246,241,228,.1); }
+    .btn:focus-visible{ outline:3px solid #f5b942; outline-offset:3px; }
+    .btn.primary{ background:#c9f24d; border-color:#c9f24d; color:#0c1d13; }
+    .btn.primary:hover{ background:#d8f874; }
+    .brand{ margin-top:44px; font-family:Georgia,serif; font-style:italic; color:rgba(246,241,228,.6); text-decoration:none; font-size:16px; }
+    .brand:hover{ color:#c9f24d; }
+    @media (prefers-reduced-motion:reduce){ .btn{ transition:none; } .btn:hover{ transform:none; } }
+  </style>
+</head>
+
+<body>
+  <div class="bg" aria-hidden="true"><div class="glow g1"></div><div class="glow g2"></div></div>
+  <div class="bar" aria-hidden="true"></div>
+
+  <main>
+    <div class="code" aria-hidden="true">404</div>
+    <h1 data-t="title">This page doesn't exist</h1>
+    <p data-t="text">The link may be old or mistyped. The rest of the site is right here.</p>
+
+    <div class="actions">
+      <a class="btn primary" href="/" data-t="home">Back to home</a>
+      <a class="btn" href="/#portfolio" data-t="cases">See real cases</a>
+      <a class="btn" href="https://wa.me/5492617624783" target="_blank" rel="noopener" data-t="wa">Message on WhatsApp</a>
+    </div>
+
+    <a class="brand" href="/">PMR Studio · pmr-studio.com</a>
+  </main>
+
+  <script src="/assets/js/404.js?v=20270101" defer></script>
+</body>
+</html>
